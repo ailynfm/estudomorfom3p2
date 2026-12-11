@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudo Morfofuncional III</title>
+<meta name="claude:search" content="Estudo dirigido de Morfofuncional em seis blocos: Anatomia e Histologia do sistema respiratório e nervoso, Fisiologia respiratória, Microbiologia (fungos, vírus, HIV, hepatites B e C), Parasitologia e Imunologia. Cada bloco tem texto direto, ilustrações em estilo atlas, pegadinhas de prova e um mini-simulado de múltipla escolha com correção. Parece um caderno de estudos com divisórias coloridas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: direto, claro, sem enrolação
+   IDEA caderno de estudos com divisórias coloridas e pranchas de atlas desenhadas à mão
+   PICTURE árvore respiratória grande na capa; cada bloco com suas pranchas (cortes, ciclos, curvas)
+   COLOUR branco, tinta quase preta; uma cor por divisória (coral, violeta H&E, azul O2, musgo, âmbar, petróleo)
+   TYPE Archivo 800 nos títulos + Source Sans 3 no texto
+   LAYOUT capa: título e índice à esquerda, prancha à direita; blocos em faixa colorida + grade de cartões; celular empilha */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#1a1b26,#ecebf2);--mute:light-dark(#555869,#a9abbb);--line:light-dark(#e3e2ea,#2c2e3b);--card:light-dark(#f7f6fa,#1a1b25);--paper:light-dark(#fffaf7,#191a22);
+--an:light-dark(#d8382f,#ff6f66);--hi:light-dark(#6a3d9e,#b48cf0);--fi:light-dark(#1c64c8,#6aa8ff);--mi:light-dark(#2d7d4f,#5fc98a);--pa:light-dark(#b86a00,#f2a83a);--im:light-dark(#0b7f86,#3cc6cc);
+--lung:light-dark(#f6b8b0,#6b3a3a);--lung2:light-dark(#ef9a90,#8a4744);--bone:light-dark(#f1e6cf,#4a4232);--cart:light-dark(#bfdcec,#2e4a5a);--ok:light-dark(#1d7a3d,#5fd18a);--no:light-dark(#c0322b,#ff7a72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:700;margin-bottom:8px}
+h4{font-size:17px;font-weight:700;margin:14px 0 4px}
+p{margin:0 0 10px}
+ul,ol{margin:4px 0 10px;padding-left:22px}
+li{margin:2px 0}
+b,strong{font-weight:700}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:center}
+.lead{font-size:18px;color:var(--mute);max-width:56ch;margin-top:14px}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.tabs a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;min-height:52px}
+.tabs a:hover{border-color:var(--c)}
+.tabs i{width:14px;height:14px;border-radius:4px;background:var(--c);flex:none}
+.tabs small{display:block;font-weight:400;color:var(--mute);font-size:14px;line-height:1.3}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;padding:8px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+.nav a:hover{background:var(--card)}
+.nav i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+@media(max-width:899px){.nav{position:static}}
+.sub{--t:color-mix(in srgb,var(--c) 10%,var(--bg))}
+.head{background:light-dark(var(--c),color-mix(in srgb,var(--c) 42%,#0d0e13));color:#fff}
+.route li::before,.btn{color:var(--bg) !important}
+.head h2{color:#fff}
+.head p{color:#fff;opacity:.95;max-width:70ch;font-size:17.5px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:15px;font-weight:600}
+.done{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;cursor:pointer;min-height:44px}
+.done input{width:22px;height:22px;accent-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card.wide{grid-column:1/-1}
+.card h3 .n{color:var(--c)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:760px){.two,.cover{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:minmax(0,1fr)}}
+.trap{background:var(--t);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);border-radius:12px;padding:12px 14px;margin:12px 0 4px}
+.trap b:first-child{color:var(--c)}
+.mem{background:var(--paper);border:1px dashed color-mix(in srgb,var(--c) 55%,transparent);border-radius:12px;padding:10px 14px;margin:10px 0}
+.tag{display:inline-block;background:var(--t);color:var(--c);font-weight:700;border-radius:6px;padding:0 7px;font-size:15px}
+.fig{overflow-x:auto;margin:8px 0 6px}
+.fig svg{display:block;width:100%;height:auto;min-width:440px}
+.cap{font-size:15px;color:var(--mute);margin-top:4px}
+svg text{font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+svg .s{font-size:13.5px;font-weight:600;fill:var(--mute)}
+svg .h{font-size:16px;font-weight:700}
+svg .w{fill:#fff;stroke:none}
+.ld{stroke:var(--mute);stroke-width:1.2;fill:none}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px;margin:8px 0}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--t);font-family:Archivo,sans-serif;font-weight:700;font-size:15px}
+.route{display:grid;gap:8px;counter-reset:st;margin:8px 0;padding:0;list-style:none}
+.route li{counter-increment:st;display:block;position:relative;padding-left:44px;min-height:30px;margin:0}
+.route li::before{content:counter(st);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Archivo,sans-serif;font-size:15px}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:8px 0}
+.vs>div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.vs h4{margin-top:0;color:var(--c)}
+.quiz{background:var(--paper);border:2px solid var(--c);border-radius:18px;padding:20px 22px;margin-top:22px}
+.quiz h3{color:var(--c)}
+.qq{border-top:1px solid var(--line);padding:14px 0}
+.qq p{font-weight:600;margin-bottom:8px}
+.op{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.op:hover{border-color:var(--c)}
+.op:focus-visible,.btn:focus-visible,.done input:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.op.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.op.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 12%,var(--bg))}
+.ex{display:none;font-size:15.5px;background:var(--card);border-radius:10px;padding:10px 12px;margin-top:6px}
+.qq.answered .ex{display:block}
+.score{font-family:Archivo,sans-serif;font-weight:800;font-size:20px}
+.btn{font:600 16px "Source Sans 3",sans-serif;background:var(--c);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+footer{color:var(--mute);font-size:15px}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 6px}.card{padding:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap cover">
+<div>
+<h1>Estudo dirigido — Morfofuncional III</h1>
+<p class="lead">Tudo o que cai na prova, em linguagem direta: Anatomia e Histologia, Fisiologia respiratória, Micro, Parasito e Imuno. Cada bloco termina com um mini-simulado corrigido, e no fim há um simulado misto.</p>
+<nav class="tabs">
+<a href="#anatomia" style="--c:var(--an)"><i></i><span>Anatomia<small>Sistema respiratório e tórax</small></span></a>
+<a href="#histologia" style="--c:var(--hi)"><i></i><span>Histologia<small>Respiratório, SNC e SNP</small></span></a>
+<a href="#fisiologia" style="--c:var(--fi)"><i></i><span>Fisiologia<small>Mecânica, gases, V/Q, controle, exames</small></span></a>
+<a href="#micro" style="--c:var(--mi)"><i></i><span>Microbiologia<small>Fungos, vírus, HIV, hepatites B e C</small></span></a>
+<a href="#parasito" style="--c:var(--pa)"><i></i><span>Parasitologia<small>Taenia, toxo, Strongyloides, Leishmania</small></span></a>
+<a href="#imuno" style="--c:var(--im)"><i></i><span>Imunologia<small>Tolerância, transplante, hipersensibilidade</small></span></a>
+</nav>
+</div>
+<div class="card" style="--c:var(--an);padding:12px">
+<div class="fig">
+<svg viewBox="0 0 780 500" role="img" aria-label="Traqueia, brônquios e pulmões em vista anterior, com lobos e fissuras">
+<g transform="translate(80,0)">
+<path d="M200,95 C150,110 95,230 85,420 C130,455 240,450 290,430 C285,330 290,200 270,130 C255,100 225,88 200,95Z" fill="var(--lung)" stroke="var(--lung2)" stroke-width="3"/>
+<path d="M440,95 C495,110 548,230 556,420 C515,456 425,455 372,440 C380,415 392,400 405,380 C415,355 400,320 362,300 C360,230 362,170 375,130 C390,100 415,90 440,95Z" fill="var(--lung)" stroke="var(--lung2)" stroke-width="3"/>
+<path d="M108,282 C160,272 230,274 288,270" stroke="var(--an)" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<path d="M108,282 C150,340 190,400 212,447" stroke="var(--an)" stroke-width="3" fill="none"/>
+<path d="M548,250 C505,320 472,390 455,452" stroke="var(--an)" stroke-width="3" fill="none"/>
+<rect x="302" y="14" width="36" height="182" rx="10" fill="var(--cart)" stroke="var(--mute)" stroke-width="1.5"/>
+<g stroke="var(--mute)" stroke-width="1.4">
+<line x1="304" y1="34" x2="336" y2="34"/><line x1="304" y1="52" x2="336" y2="52"/><line x1="304" y1="70" x2="336" y2="70"/><line x1="304" y1="88" x2="336" y2="88"/><line x1="304" y1="106" x2="336" y2="106"/><line x1="304" y1="124" x2="336" y2="124"/><line x1="304" y1="142" x2="336" y2="142"/><line x1="304" y1="160" x2="336" y2="160"/><line x1="304" y1="178" x2="336" y2="178"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-linecap="round">
+<path d="M316,194 L262,250" stroke-width="13"/>
+<path d="M326,194 L420,262" stroke-width="11"/>
+<path d="M262,250 L222,190 L196,150" stroke-width="7"/>
+<path d="M262,250 L248,300" stroke-width="8"/>
+<path d="M248,300 L270,330" stroke-width="5"/>
+<path d="M248,300 L205,380 L180,420" stroke-width="6"/>
+<path d="M248,300 L245,400" stroke-width="5"/>
+<path d="M420,262 L440,200 L452,150" stroke-width="6"/>
+<path d="M420,262 L398,350" stroke-width="5"/>
+<path d="M420,262 L470,350 L500,410" stroke-width="6"/>
+<path d="M440,330 L455,420" stroke-width="4"/>
+</g>
+<circle cx="321" cy="196" r="5" fill="var(--an)"/>
+</g>
+<text x="372" y="40" text-anchor="end" class="h">Traqueia (C6 → T4/T5)</text>
+<text x="8" y="150">Lobo superior D</text><path class="ld" d="M128,146 L262,170"/>
+<text x="8" y="252">Fissura horizontal</text><path class="ld" d="M140,256 L240,272"/>
+<text x="8" y="322">Lobo médio</text><path class="ld" d="M92,318 L330,318"/>
+<text x="8" y="392">Fissura oblíqua</text><path class="ld" d="M122,388 L232,382"/>
+<text x="8" y="470">Lobo inferior D</text><path class="ld" d="M124,466 L210,430"/>
+<text x="652" y="150">Lobo superior E</text><path class="ld" d="M648,146 L585,175"/>
+<text x="652" y="262">Fissura oblíqua</text><path class="ld" d="M648,258 L622,262"/>
+<text x="652" y="335">Incisura cardíaca</text><path class="ld" d="M648,331 L492,340"/>
+<text x="652" y="420">Língula</text><path class="ld" d="M648,416 L475,418"/>
+<text x="652" y="470">Lobo inferior E</text><path class="ld" d="M648,466 L600,430"/>
+<text x="402" y="222" class="s">carina</text>
+</svg>
+</div>
+<p class="cap" style="padding:0 6px">Vista anterior. Pulmão direito: 3 lobos e 2 fissuras. Pulmão esquerdo: 2 lobos, 1 fissura, incisura cardíaca e língula. O brônquio direito é mais curto, largo e vertical.</p>
+</div>
+</div>
+</header>
+
+<div class="nav"><div class="scroll">
+<a href="#anatomia" style="--c:var(--an)"><i></i>Anatomia</a>
+<a href="#histologia" style="--c:var(--hi)"><i></i>Histologia</a>
+<a href="#fisiologia" style="--c:var(--fi)"><i></i>Fisiologia</a>
+<a href="#micro" style="--c:var(--mi)"><i></i>Micro</a>
+<a href="#parasito" style="--c:var(--pa)"><i></i>Parasito</a>
+<a href="#imuno" style="--c:var(--im)"><i></i>Imuno</a>
+<a href="#simulado" style="--c:var(--ink)"><i></i>Simulado misto</a>
+</div></div>
+
+<main>
+
+<!-- ===================== ANATOMIA ===================== -->
+<section id="anatomia" class="sub" style="--c:var(--an)">
+<div class="head band"><div class="wrap">
+<h2>Anatomia — Sistema respiratório</h2>
+<p>Base: roteiro do Prof. Kauã (Aulas 01 a 03) + o que costuma ir além nas questões (drenagem dos meatos, inervação da laringe, vascularização e linhas da pleura). Na prática, saiba apontar cada estrutura das tabelas do roteiro.</p>
+<div class="chips"><span>Tórax e respiração</span><span>Nariz e seios</span><span>Faringe</span><span>Laringe</span><span>Traqueia</span><span>Árvore brônquica</span><span>Pulmões e hilo</span><span>Pleuras</span></div>
+<label class="done"><input type="checkbox" data-done="anatomia"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card">
+<h3><span class="n">1.</span> Visão geral: conduzir × trocar</h3>
+<p>O sistema respiratório faz a <b>hematose</b> (troca de gases) na <b>membrana alvéolo-capilar</b>. Também: elimina um pouco de água e calor, ajuda a regular o <b>pH</b> do sangue, produz a voz (<b>fonação</b>), filtra, aquece e umedece o ar e tem os receptores do <b>olfato</b>.</p>
+<div class="vs">
+<div><h4>Porção condutora</h4>Só leva o ar. Arcabouço ósseo e principalmente cartilaginoso: nariz externo → cavidades nasais e seios → faringe → laringe → traqueia → brônquios principais, lobares e segmentares → bronquíolos → <b>bronquíolos terminais</b>.</div>
+<div><h4>Porção respiratória</h4>Onde há troca, dentro do pulmão: <b>bronquíolos respiratórios</b> → ductos alveolares → sacos alveolares → <b>alvéolos</b>.</div>
+</div>
+<div class="trap"><b>Pegadinha:</b> o bronquíolo terminal ainda é <b>condutor</b>. A troca começa no bronquíolo <b>respiratório</b>, porque ele já tem alvéolos na parede.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">2.</span> Tórax e caixa torácica</h3>
+<p>Cone truncado: estreito em cima, largo embaixo. Caixa torácica = <b>12 pares de costelas</b> + cartilagens costais, <b>1 esterno</b> e <b>12 vértebras torácicas</b> com discos.</p>
+<ul>
+<li><b>Verdadeiras (I–VII)</b>: ligam-se direto ao esterno (vertebroesternais).</li>
+<li><b>Falsas (VIII–X)</b>: cartilagem se une à de cima e forma a <b>margem costal</b> (vertebrocondrais).</li>
+<li><b>Flutuantes (XI–XII)</b>: não chegam ao esterno.</li>
+</ul>
+<p><b>Ângulo do esterno</b> (manúbrio + corpo) = 2ª costela = nível T4/T5, onde a traqueia se divide.</p>
+<table>
+<tr><th>Abertura</th><th>Superior</th><th>Inferior</th></tr>
+<tr><td>Posterior</td><td>T1</td><td>T12</td></tr>
+<tr><td>Lateral</td><td>1º par de costelas e cartilagens</td><td>11º e 12º pares; cartilagens 7–10 (margem costal)</td></tr>
+<tr><td>Anterior</td><td>Margem superior do manúbrio</td><td>Articulação xifoesternal</td></tr>
+</table>
+<p class="cap">Articulações: cabeça da costela, costotransversária, esternocostal, costocondral, intercondral, esternoclavicular, manubrioesternal, xifoesternal.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">3.</span> Músculos e movimentos da respiração</h3>
+<div class="two">
+<div><h4>Inspiração</h4><ul><li><b>Diafragma</b> (principal: desce)</li><li>Intercostais externos</li><li>Acessórios: esternocleidomastóideo, escalenos</li></ul></div>
+<div><h4>Expiração forçada</h4><ul><li>Intercostais internos</li><li>Oblíquos externo e interno</li><li>Transverso e reto do abdome</li></ul><p class="cap">A expiração em repouso é passiva (retração elástica).</p></div>
+</div>
+<div class="fig"><svg viewBox="0 0 560 210" role="img" aria-label="Movimentos em braço de bomba, alça de balde e descida do diafragma">
+<g transform="translate(20,20)">
+<rect x="0" y="10" width="14" height="150" rx="5" fill="var(--bone)" stroke="var(--mute)"/>
+<path d="M14,40 C70,48 110,80 120,120" stroke="var(--mute)" stroke-width="7" fill="none" stroke-linecap="round" opacity=".45"/>
+<path d="M14,40 C70,36 116,62 134,98" stroke="var(--an)" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M126,126 L142,96" stroke="var(--an)" stroke-width="2" marker-end="url(#ar)"/>
+<text x="0" y="185" class="h">Braço de bomba</text><text x="0" y="203" class="s">costelas superiores: ↑ anteroposterior</text>
+</g>
+<g transform="translate(210,20)">
+<rect x="56" y="10" width="14" height="110" rx="5" fill="var(--bone)" stroke="var(--mute)"/>
+<path d="M63,40 C10,50 0,110 63,120" stroke="var(--mute)" stroke-width="7" fill="none" opacity=".45"/>
+<path d="M63,40 C-10,40 -18,110 63,120" stroke="var(--an)" stroke-width="7" fill="none"/>
+<path d="M63,40 C116,50 126,110 63,120" stroke="var(--mute)" stroke-width="7" fill="none" opacity=".45"/>
+<path d="M63,40 C136,40 144,110 63,120" stroke="var(--an)" stroke-width="7" fill="none"/>
+<text x="-10" y="165" class="h">Alça de balde</text><text x="-10" y="183" class="s">costelas inferiores (VII–X):</text><text x="-10" y="201" class="s">↑ transverso</text>
+</g>
+<g transform="translate(390,20)">
+<path d="M0,20 L0,150 L150,150 L150,20" fill="none" stroke="var(--bone)" stroke-width="8"/>
+<path d="M4,95 C40,40 110,40 146,95" stroke="var(--mute)" stroke-width="5" fill="none" opacity=".5"/>
+<path d="M4,120 C40,78 110,78 146,120" stroke="var(--an)" stroke-width="5" fill="none"/>
+<path d="M75,52 L75,80" stroke="var(--an)" stroke-width="2" marker-end="url(#ar)"/>
+<text x="0" y="185" class="h">Diafragma desce</text><text x="0" y="203" class="s">↑ diâmetro vertical</text>
+</g>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="var(--an)"/></marker></defs>
+</svg></div>
+</article>
+
+<article class="card">
+<h3><span class="n">4.</span> Nariz e cavidade nasal</h3>
+<p><b>Nariz</b> = nariz externo + cavidades nasais + seios paranasais. Nariz externo é piramidal: raiz, dorso, ápice, asas e narinas. Esqueleto <b>principalmente cartilagíneo</b> (cartilagem do septo, lateral e alar maior); a parte óssea são os <b>ossos nasais</b>, os processos frontais da maxila e a parte nasal do frontal.</p>
+<p><b>Septo nasal:</b> na frente, parte membranosa e <b>cartilagem do septo</b>; atrás, osso: <b>lâmina perpendicular do etmoide</b> (em cima) + <b>vômer</b> (embaixo). Atrás, a cavidade se abre na nasofaringe pelas <b>coanas</b> (separadas pelo vômer).</p>
+<p><b>Três regiões:</b> <span class="tag">vestíbulo</span> pele com pelos (vibrissas) que filtram · <span class="tag">respiratória</span> muito vascularizada, aquece e umedece · <span class="tag">olfatória</span> no teto; os neurônios cruzam a <b>lâmina cribriforme</b> até o bulbo olfatório.</p>
+<div class="fig"><svg viewBox="0 0 540 250" role="img" aria-label="Corte sagital da parede lateral da cavidade nasal com conchas e meatos">
+<path d="M40,210 L40,90 C60,40 140,20 260,24 C380,26 450,60 470,120 L470,210Z" fill="var(--paper)" stroke="var(--mute)" stroke-width="2"/>
+<path d="M190,62 C250,40 330,44 380,60 C350,72 260,74 190,62Z" fill="var(--lung2)" stroke="var(--an)" stroke-width="2"/>
+<path d="M130,108 C220,80 350,84 430,108 C380,128 220,130 130,108Z" fill="var(--lung2)" stroke="var(--an)" stroke-width="2"/>
+<path d="M80,160 C200,132 360,136 450,162 C390,184 200,186 80,160Z" fill="var(--lung2)" stroke="var(--an)" stroke-width="2"/>
+<rect x="40" y="208" width="430" height="10" fill="var(--bone)"/>
+<text x="250" y="60" text-anchor="middle" class="s" style="fill:var(--ink)">concha superior</text>
+<text x="280" y="106" text-anchor="middle" class="s" style="fill:var(--ink)">concha média</text>
+<text x="265" y="159" text-anchor="middle" class="s" style="fill:var(--ink)">concha inferior</text>
+<text x="470" y="44">Recesso esfenoetmoidal</text><path class="ld" d="M466,40 L392,52"/>
+<text x="474" y="86" class="s">seio esfenoidal</text>
+<text x="20" y="82" class="s">meato superior</text>
+<text x="20" y="130" class="s">meato médio</text>
+<text x="20" y="190" class="s">meato inferior</text>
+<text x="190" y="236" class="s">palato duro</text>
+<text x="474" y="196" class="s">coana →</text>
+</svg></div>
+<table>
+<tr><th>Onde abre</th><th>O que drena ali</th></tr>
+<tr><td>Recesso esfenoetmoidal</td><td><b>Seio esfenoidal</b> (acima da concha superior)</td></tr>
+<tr><td>Meato superior</td><td>Células etmoidais posteriores</td></tr>
+<tr><td>Meato médio</td><td>Seios <b>frontal</b>, <b>maxilar</b> e células etmoidais anteriores e médias</td></tr>
+<tr><td>Meato inferior</td><td><b>Ducto lacrimonasal</b> (lágrima)</td></tr>
+</table>
+<div class="trap"><b>Pegadinha:</b> conchas <b>superior e média são partes do etmoide</b>; a <b>inferior é um osso isolado</b>. As conchas aumentam a superfície da mucosa (aquecer e umedecer). O único seio que <b>não</b> abre em meato é o esfenoidal.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">5.</span> Seios paranasais</h3>
+<p>Cavidades cheias de ar dentro de ossos do crânio (ossos <b>pneumáticos</b>), formadas por evaginação da cavidade nasal. Revestidos pela mesma mucosa, porém <b>mais fina e menos vascularizada</b>.</p>
+<ul>
+<li>Quatro: <b>frontal, maxilar, etmoidal (células etmoidais) e esfenoidal</b>.</li>
+<li>Ausentes ou rudimentares ao nascer; crescem na infância e sobretudo na puberdade.</li>
+<li>Funções: ajudam no <b>crescimento da face</b>, são <b>câmaras de ressonância</b> da voz e deixam o crânio mais leve.</li>
+<li>O <b>maxilar</b> é o maior; seu óstio fica alto na parede, por isso drena mal (sinusite maxilar é a mais comum).</li>
+</ul>
+<div class="mem"><b>Para gravar:</b> "Fê Ma Et Es" — Frontal, Maxilar, Etmoidal, Esfenoidal.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">6.</span> Faringe</h3>
+<p>Tubo <b>muscular de ~12 cm</b>, da base do crânio até <b>C6</b>, na frente das vértebras C1–C6. Abaixo de C6 continua como <b>esôfago</b>.</p>
+<div class="fig"><svg viewBox="0 0 520 230" role="img" aria-label="Divisões da faringe e seus limites">
+<rect x="150" y="12" width="90" height="62" rx="8" fill="color-mix(in srgb,var(--an) 30%,var(--card))"/>
+<rect x="150" y="80" width="90" height="62" rx="8" fill="color-mix(in srgb,var(--an) 55%,var(--card))"/>
+<rect x="150" y="148" width="90" height="62" rx="8" fill="color-mix(in srgb,var(--an) 80%,var(--card))"/>
+<text x="195" y="48" text-anchor="middle" class="h">Naso</text>
+<text x="195" y="116" text-anchor="middle" class="h">Oro</text>
+<text x="195" y="184" text-anchor="middle" class="h w" style="stroke:none">Laringo</text>
+<text x="140" y="18" text-anchor="end" class="s">coanas / base do crânio</text>
+<text x="140" y="82" text-anchor="end" class="s">palato mole</text>
+<text x="140" y="150" text-anchor="end" class="s">margem sup. da epiglote</text>
+<text x="140" y="214" text-anchor="end" class="s">cricoide (C6)</text>
+<text x="252" y="40">atrás das cavidades nasais</text><text x="252" y="58" class="s">só respiratória</text>
+<text x="252" y="108">atrás da cavidade oral</text><text x="252" y="126" class="s">ar + alimento</text>
+<text x="252" y="176">atrás da laringe</text><text x="252" y="194" class="s">ar + alimento → esôfago</text>
+</svg></div>
+<p>Na <b>nasofaringe</b> (roteiro prático): <b>óstio faríngeo da tuba auditiva</b>, <b>toro tubário</b> (a "borda" saliente em volta do óstio), <b>recesso faríngeo</b> (atrás do toro), <b>prega salpingofaríngea</b> e a <b>tonsila faríngea</b> ("adenoide").</p>
+<p><b>Tonsilas</b> = tecido linfático de defesa (anel linfático da faringe: faríngea, tubárias, palatinas e lingual).</p>
+<div class="trap"><b>Pegadinha:</b> só a <b>nasofaringe</b> é exclusivamente respiratória. Oro e laringofaringe são dos sistemas respiratório <b>e</b> digestório.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">7.</span> Laringe</h3>
+<p>~<b>4,5 cm</b>, no plano mediano anterior do pescoço. É via aérea e <b>órgão da fonação</b>. Fica na frente da laringofaringe, comunica-se com ela pelo <b>ádito da laringe</b> e continua embaixo com a traqueia.</p>
+<div class="two">
+<div class="fig" style="margin:0"><svg viewBox="0 0 300 330" role="img" aria-label="Cartilagens da laringe em vista anterior" style="min-width:260px">
+<path d="M122,10 C140,0 160,0 178,10 L170,58 L130,58Z" fill="var(--cart)" stroke="var(--mute)"/>
+<path d="M78,66 L222,66 L232,58 M78,66 L68,58" stroke="var(--bone)" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="96" y="76" width="108" height="16" fill="color-mix(in srgb,var(--mute) 25%,transparent)"/>
+<path d="M90,96 L210,96 L200,170 L150,186 L100,170Z" fill="var(--cart)" stroke="var(--mute)" stroke-width="2"/>
+<path d="M140,96 L150,112 L160,96" fill="none" stroke="var(--mute)" stroke-width="2"/>
+<rect x="128" y="186" width="44" height="12" fill="color-mix(in srgb,var(--mute) 25%,transparent)"/>
+<path d="M100,198 L200,198 L196,222 L104,222Z" fill="var(--cart)" stroke="var(--mute)" stroke-width="2"/>
+<g fill="var(--cart)" stroke="var(--mute)"><rect x="110" y="230" width="80" height="14" rx="6"/><rect x="110" y="250" width="80" height="14" rx="6"/><rect x="110" y="270" width="80" height="14" rx="6"/><rect x="110" y="290" width="80" height="14" rx="6"/></g>
+<text x="190" y="24">Epiglote</text>
+<text x="236" y="62" class="s">Hioide</text>
+<text x="8" y="88" class="s">membrana</text><text x="8" y="104" class="s">tíreo-hióidea</text>
+<text x="216" y="136">Tireoide</text>
+<text x="160" y="126" class="s">proeminência</text>
+<text x="8" y="196" class="s">lig. cricotireóideo</text>
+<text x="206" y="216">Cricoide</text>
+<text x="196" y="276">Traqueia</text>
+</svg></div>
+<div>
+<h4>Cartilagens</h4>
+<p><b>Ímpares (3):</b> tireoide, cricoide, epiglote.<br><b>Pares (3):</b> aritenoides, corniculadas, cuneiformes.</p>
+<p>A <b>cricoide</b> é o único anel completo (lâmina atrás, arco na frente). A <b>tireoide</b> tem a <b>proeminência laríngea</b> ("pomo de Adão"), incisura tireóidea superior, linha oblíqua, cornos superior e inferior.</p>
+<p>O <b>ligamento cricotireóideo mediano</b> é o local da <b>cricotireoidostomia</b> (via aérea de emergência).</p>
+</div>
+</div>
+<h4>Por dentro: três andares</h4>
+<p><b>Vestíbulo</b> (acima das pregas vestibulares) → <b>ventrículo</b> (entre as pregas) → <b>cavidade infraglótica</b> (abaixo das pregas vocais). Muitas glândulas mucosas.</p>
+<div class="vs">
+<div><h4>Pregas vestibulares</h4>"Cordas vocais <b>falsas</b>". Ficam acima. Ligamento conjuntivo + mucosa. Função de <b>proteção</b>: fecham na deglutição.</div>
+<div><h4>Pregas vocais</h4>"Cordas vocais <b>verdadeiras</b>". Ficam abaixo. <b>Músculo vocal + ligamento vocal + mucosa</b>. Vibram com o ar expirado e produzem o som.</div>
+</div>
+<p><b>Ádito da laringe</b> limitado pela epiglote, pregas ariepiglóticas e cartilagens corniculadas. Entre a língua e a epiglote: <b>prega glossoepiglótica mediana</b> (com as valéculas ao lado).</p>
+<div class="mem"><b>Vai além do roteiro:</b> todos os músculos intrínsecos são inervados pelo <b>nervo laríngeo recorrente</b> (ramo do vago), <b>exceto o cricotireóideo</b> (ramo externo do laríngeo superior). Lesão do recorrente (cirurgia de tireoide) → rouquidão.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">8.</span> Traqueia</h3>
+<p>Tubo <b>fibrocartilagíneo</b>, ~15–18 cm no roteiro (≈10–12 cm em outros livros), diâmetro ~2,5 cm. Começa na margem inferior da cricoide (<b>C6</b>) e termina no <b>ângulo do esterno / disco T4–T5</b>, onde se divide na <b>carina</b> em brônquios principais D e E.</p>
+<ul>
+<li><b>15–20 semianéis</b> de cartilagem hialina em "C", abertos para trás.</li>
+<li>Atrás: <b>parede membranácea</b> com <b>músculo liso</b> (músculo traqueal), encostada no <b>esôfago</b>.</li>
+<li>Entre os anéis: <b>ligamentos anulares</b> (dão flexibilidade).</li>
+</ul>
+<p><b>Relações:</b> lados → artérias carótidas comuns e lobos da tireoide; abaixo do istmo → arco venoso jugular e veias tireóideas inferiores; lado direito na raiz do pescoço → <b>tronco braquiocefálico</b>.</p>
+<div class="trap"><b>Pegadinha:</b> a traqueia fica <b>na frente</b> do esôfago. Desvio da linha média = sinal de doença (ex.: pneumotórax hipertensivo, massa). Trauma de traqueia costuma lesar também o esôfago.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">9.</span> Árvore brônquica</h3>
+<div class="two">
+<div>
+<div class="vs">
+<div><h4>Brônquio principal D</h4>Mais <b>largo, curto e vertical</b>. Entra direto no hilo. Por isso <b>corpo estranho aspirado</b> costuma ir para a direita.</div>
+<div><h4>Brônquio principal E</h4>Mais <b>longo e horizontal</b>. Passa <b>abaixo do arco da aorta</b> e <b>na frente</b> do esôfago e da aorta torácica.</div>
+</div>
+<p><b>Principal</b> (1ª ordem) → <b>lobares</b> (2ª: <b>3 à D, 2 à E</b>) → <b>segmentares</b> (3ª: um para cada segmento broncopulmonar) → 20 a 25 gerações de <b>bronquíolos</b> → bronquíolo terminal → bronquíolos respiratórios → <b>2 a 11 ductos alveolares</b> → cada um com <b>5–6 sacos alveolares</b> → alvéolos (~300 milhões; continuam se formando até ~8 anos).</p>
+<p>Brônquios têm cartilagem (cada vez mais esparsa); <b>bronquíolos não têm cartilagem nem glândulas</b>.</p>
+<p><b>Ácino pulmonar</b> = bronquíolo respiratório + ductos + sacos + alvéolos (unidade de troca). <b>Lóbulo</b> = conjunto de ácinos a partir de um bronquíolo terminal.</p>
+</div>
+<div class="scroll"><table>
+<tr><th>Zona</th><th>Ramificação</th><th style="text-align:right">Geração</th></tr>
+<tr><td rowspan="5"><b>Condução</b></td><td>Traqueia</td><td style="text-align:right">0</td></tr>
+<tr><td>Brônquios principais</td><td style="text-align:right">1</td></tr>
+<tr><td>Brônquios lobares (3 D / 2 E)</td><td style="text-align:right">2</td></tr>
+<tr><td>Brônquios segmentares</td><td style="text-align:right">3 (10 por pulmão)</td></tr>
+<tr><td>Bronquíolos e terminais</td><td style="text-align:right">11–16</td></tr>
+<tr><td rowspan="3"><b>Respiratória</b></td><td>Bronquíolos respiratórios</td><td style="text-align:right">17–19</td></tr>
+<tr><td>Ductos alveolares</td><td style="text-align:right">20–22</td></tr>
+<tr><td>Sacos alveolares</td><td style="text-align:right">23</td></tr>
+</table></div>
+</div>
+<h4>Segmentos broncopulmonares (decore pelos lobos)</h4>
+<div class="scroll"><table>
+<tr><th>Lobo</th><th>Pulmão direito (10)</th><th>Pulmão esquerdo (8–10)</th></tr>
+<tr><td>Superior</td><td>Apical (I), posterior (II), anterior (III)</td><td><b>Apicoposterior (I+II)</b>, anterior (III), <b>lingular superior (IV)</b>, <b>lingular inferior (V)</b></td></tr>
+<tr><td>Médio</td><td>Lateral (IV), medial (V)</td><td>— (a língula faz esse papel)</td></tr>
+<tr><td>Inferior</td><td>Superior (VI), basal medial (VII), basal anterior (VIII), basal lateral (IX), basal posterior (X)</td><td>Superior (VI), <b>basal anteromedial (VII+VIII)</b>, basal lateral (IX), basal posterior (X)</td></tr>
+</table></div>
+<p>Cada segmento é uma <b>pirâmide</b> (ápice para a raiz, base para a pleura), separada por septos de conjuntivo, com <b>brônquio segmentar + ramo terciário da artéria pulmonar</b> próprios. Por isso é <b>ressecável cirurgicamente</b> sozinho. Total: 18–20.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">10.</span> Pulmões</h3>
+<div class="two">
+<div>
+<p>Leves, esponjosos e <b>elásticos</b> (retraem a ~1/3 se o tórax for aberto). Separados pelo <b>mediastino</b>. Cada pulmão tem:</p>
+<ul>
+<li><b>Ápice</b>: sobe acima da 1ª costela, coberto pela cúpula da pleura.</li>
+<li><b>Base</b>: côncava, apoiada na cúpula do diafragma.</li>
+<li><b>3 faces</b>: costal (lisa, convexa), mediastinal (côncava, tem o <b>hilo</b>) e diafragmática.</li>
+<li><b>3 margens</b>: anterior (recobre o coração), inferior (contorna a base) e posterior (larga, arredondada).</li>
+</ul>
+<table>
+<tr><th></th><th>Direito</th><th>Esquerdo</th></tr>
+<tr><td>Lobos</td><td>3 (sup, médio, inf)</td><td>2 (sup, inf)</td></tr>
+<tr><td>Fissuras</td><td>Oblíqua + horizontal</td><td>Só oblíqua</td></tr>
+<tr><td>Forma</td><td>Maior e mais pesado, porém <b>mais curto e largo</b> (fígado empurra a cúpula D para cima)</td><td>Mais estreito; <b>incisura cardíaca</b> e <b>língula</b></td></tr>
+<tr><td>Margem anterior</td><td>Quase reta</td><td>Com incisura cardíaca</td></tr>
+<tr><td>Face mediastinal</td><td>Sulco do esôfago, VCS, VCI, arco da v. ázigo; impressão cardíaca pequena</td><td><b>Impressão cardíaca grande</b>, sulco do arco da aorta e da aorta descendente, a. subclávia</td></tr>
+</table>
+</div>
+<div>
+<h4>Hilo e raiz do pulmão</h4>
+<p><b>Raiz</b> = brônquio + artéria pulmonar + veias pulmonares (superior e inferior) + vasos brônquicos, linfáticos e plexo nervoso. <b>Hilo</b> = a "porta" em forma de cunha na face mediastinal.</p>
+<div class="fig"><svg viewBox="0 0 460 230" role="img" aria-label="Hilo do pulmão direito e esquerdo">
+<g transform="translate(20,20)">
+<path d="M70,0 C130,0 160,40 150,90 C142,130 110,140 96,170 L84,190 L76,170 C40,140 0,120 10,70 C16,25 40,0 70,0Z" fill="var(--paper)" stroke="var(--mute)" stroke-dasharray="4 3"/>
+<circle cx="100" cy="34" r="18" fill="var(--cart)" stroke="var(--mute)"/>
+<circle cx="64" cy="54" r="20" fill="#6b5bd6" opacity=".85"/>
+<circle cx="104" cy="80" r="20" fill="var(--cart)" stroke="var(--mute)"/>
+<circle cx="50" cy="104" r="15" fill="var(--an)" opacity=".85"/>
+<circle cx="84" cy="128" r="15" fill="var(--an)" opacity=".85"/>
+<text x="80" y="214" text-anchor="middle" class="h">Hilo direito</text>
+</g>
+<g transform="translate(250,20)">
+<path d="M70,0 C130,0 160,40 150,90 C142,130 110,140 96,170 L84,190 L76,170 C40,140 0,120 10,70 C16,25 40,0 70,0Z" fill="var(--paper)" stroke="var(--mute)" stroke-dasharray="4 3"/>
+<circle cx="82" cy="34" r="22" fill="#6b5bd6" opacity=".85"/>
+<circle cx="96" cy="78" r="22" fill="var(--cart)" stroke="var(--mute)"/>
+<circle cx="46" cy="78" r="15" fill="var(--an)" opacity=".85"/>
+<circle cx="70" cy="122" r="15" fill="var(--an)" opacity=".85"/>
+<text x="80" y="214" text-anchor="middle" class="h">Hilo esquerdo</text>
+</g>
+</svg></div>
+<p class="cap"><span style="color:#6b5bd6">●</span> artéria pulmonar · <span style="color:var(--mute)">○</span> brônquio · <span style="color:var(--an)">●</span> veias pulmonares (vista medial; anterior à esquerda do desenho)</p>
+<ul>
+<li><b>Artéria</b>: em cima (no E é a estrutura mais alta).</li>
+<li><b>Veias</b>: sempre <b>anteriores e inferiores</b>.</li>
+<li><b>Brônquio</b>: no meio da parte posterior.</li>
+<li>No D, o <b>brônquio lobar superior</b> sai antes e fica <b>acima</b> da artéria: brônquio "<b>epiarterial</b>".</li>
+</ul>
+<p>Abaixo do hilo a pleura forma o <b>ligamento pulmonar</b>.</p>
+</div>
+</div>
+<div class="mem"><b>Vascularização (cai muito):</b> <b>artérias pulmonares</b> levam sangue <b>pouco oxigenado</b> para a troca; <b>veias pulmonares</b> (4) levam sangue <b>oxigenado</b> ao átrio esquerdo; <b>artérias brônquicas</b> (da aorta) nutrem brônquios e pleura visceral. Inervação: <b>plexo pulmonar</b> — vago (parassimpático) contrai os brônquios; simpático dilata.</div>
+<div class="trap"><b>Pegadinha:</b> no cadáver aparecem impressões de costelas, coração e vasos; em peça fresca/cirurgia só se vê a <b>impressão cardíaca</b>. A <b>língula</b> é do pulmão <b>esquerdo</b> e desliza no recesso costomediastinal.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">11.</span> Pleuras</h3>
+<p>Cada pulmão fica num <b>saco seroso</b> de duas lâminas contínuas no <b>hilo</b> (como um punho enfiado num balão):</p>
+<ul>
+<li><b>Pleura visceral</b>: colada no pulmão, entra nas fissuras, deixa a superfície lisa e brilhante. <b>Não dói</b> (inervação autonômica).</li>
+<li><b>Pleura parietal</b>: reveste a cavidade; mais espessa, pode ser descolada em cirurgia. Partes: <b>costal, mediastinal, diafragmática e cervical (cúpula)</b>. <b>Sensível à dor</b> (nervos intercostais e frênico).</li>
+</ul>
+<p><b>Cavidade pleural</b>: espaço <b>virtual</b> com fina camada de líquido seroso que lubrifica e "cola" as lâminas.</p>
+<p><b>Recessos pleurais</b> (onde a cavidade é mais larga e o pulmão entra na inspiração profunda): <b>costodiafragmático</b> e <b>costomediastinal</b>.</p>
+<div class="fig"><svg viewBox="0 0 440 210" role="img" aria-label="Lâminas da pleura e recesso costodiafragmático">
+<path d="M60,20 C20,60 20,150 40,190 L210,190 L210,20Z" fill="none" stroke="var(--im)" stroke-width="4"/>
+<path d="M80,36 C44,70 46,140 76,168 C120,160 170,160 196,166 L196,36Z" fill="var(--lung)" stroke="var(--an)" stroke-width="3"/>
+<path d="M40,190 C60,182 70,176 76,168" stroke="var(--mute)" stroke-dasharray="3 3" fill="none"/>
+<text x="230" y="40" class="s" style="fill:var(--an)">pleura visceral</text>
+<text x="230" y="64" class="s" style="fill:var(--im)">pleura parietal</text>
+<text x="230" y="100">cavidade pleural (virtual)</text>
+<text x="230" y="180">recesso costodiafragmático</text><path class="ld" d="M226,176 L60,182"/>
+</svg></div>
+<table>
+<tr><th>Linha</th><th>Pulmão (margem inf.)</th><th>Pleura</th></tr>
+<tr><td>Medioclavicular</td><td>6ª costela</td><td>8ª costela</td></tr>
+<tr><td>Axilar média</td><td>8ª costela</td><td>10ª costela</td></tr>
+<tr><td>Paravertebral</td><td>10ª costela</td><td>12ª costela</td></tr>
+</table>
+<div class="trap"><b>Clínica:</b> líquido (derrame) e sangue se acumulam no <b>recesso costodiafragmático</b>. A agulha da toracocentese entra rente à <b>borda superior da costela de baixo</b>, para não lesar veia, artéria e nervo intercostais, que correm na borda inferior.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">12.</span> Checklist da prova prática</h3>
+<p>Aponte cada uma no modelo ou na imagem:</p>
+<p><b>Nariz:</b> osso nasal, raiz, dorso, ápice, asa, narinas.</p>
+<p><b>Cavidade nasal:</b> conchas e meatos (sup/médio/inf), coana, septo, vestíbulo, palato duro, palato mole, úvula.</p>
+<p><b>Seios:</b> frontal, maxilar, esfenoidal, células etmoidais.</p>
+<p><b>Faringe:</b> naso/oro/laringofaringe, óstio da tuba auditiva, toro tubário, recesso faríngeo, prega salpingofaríngea, tonsila faríngea.</p>
+<p><b>Laringe:</b> hioide, membrana tíreo-hióidea, tireoide (lâmina, cornos, incisura, proeminência), cricoide, aritenoide, corniculada, cuneiforme, epiglote, ligs. cricotireóideo mediano e cricotraqueal, pregas glossoepiglótica, ariepiglótica, vestibular e vocal, ventrículo.</p>
+<p><b>Traqueia:</b> anel, ligamentos anulares, parte membranácea, carina.</p>
+<p><b>Árvore e pulmões:</b> brônquios principais, lobares e segmentares; ápice, base, faces, margens, fissuras, lobos, língula, impressão cardíaca, sulcos do esôfago e da aorta.</p>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="anat"></div></div>
+</div>
+</section>
+
+<!-- ===================== HISTOLOGIA ===================== -->
+<section id="histologia" class="sub" style="--c:var(--hi)">
+<div class="head band"><div class="wrap">
+<h2>Histologia — Respiratório, SNC e SNP</h2>
+<p>Pelo cronograma: sistema respiratório (vias superiores e inferiores), sistema nervoso central e periférico. Na lâmina, a pergunta é sempre "que epitélio é esse, tem cartilagem, tem glândula, tem músculo?".</p>
+<div class="chips"><span>Epitélio respiratório</span><span>Nariz → alvéolo</span><span>Barreira hematoaérea</span><span>Neurônio e glia</span><span>Córtex, cerebelo, medula</span><span>Meninges e BHE</span><span>Nervo e gânglios</span></div>
+<label class="done"><input type="checkbox" data-done="histologia"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card">
+<h3><span class="n">1.</span> Epitélio respiratório</h3>
+<p>É o <b>pseudoestratificado colunar ciliado com células caliciformes</b>. "Pseudo" porque todas as células tocam a lâmina basal, mas os núcleos ficam em alturas diferentes.</p>
+<div class="fig"><svg viewBox="0 0 520 240" role="img" aria-label="Epitélio pseudoestratificado colunar ciliado com células caliciformes">
+<rect x="20" y="190" width="480" height="8" fill="var(--hi)" opacity=".5"/>
+<g fill="color-mix(in srgb,var(--hi) 14%,var(--card))" stroke="var(--hi)" stroke-width="1.5">
+<path d="M30,190 L30,60 L80,60 L80,190Z"/><path d="M130,190 L130,60 L180,60 L180,190Z"/><path d="M230,190 L230,60 L280,60 L280,190Z"/><path d="M380,190 L380,60 L430,60 L430,190Z"/><path d="M430,190 L430,60 L480,60 L480,190Z"/>
+</g>
+<g stroke="var(--hi)" stroke-width="1.5" fill="none"><path d="M80,190 C78,120 84,70 105,58 C126,70 132,120 130,190"/><path d="M280,190 C278,120 284,70 305,58 C326,70 332,120 330,190"/></g>
+<ellipse cx="105" cy="108" rx="20" ry="40" fill="#e9eef8" stroke="var(--hi)"/>
+<ellipse cx="305" cy="108" rx="20" ry="40" fill="#e9eef8" stroke="var(--hi)"/>
+<path d="M330,190 L332,140 L378,140 L380,190Z" fill="color-mix(in srgb,var(--hi) 22%,var(--card))" stroke="var(--hi)"/>
+<path d="M180,190 L182,150 L228,150 L230,190Z" fill="color-mix(in srgb,var(--hi) 22%,var(--card))" stroke="var(--hi)"/>
+<g fill="var(--hi)"><ellipse cx="55" cy="150" rx="9" ry="13"/><ellipse cx="155" cy="125" rx="9" ry="13"/><ellipse cx="255" cy="150" rx="9" ry="13"/><ellipse cx="405" cy="120" rx="9" ry="13"/><ellipse cx="455" cy="150" rx="9" ry="13"/><ellipse cx="205" cy="172" rx="9" ry="9"/><ellipse cx="355" cy="166" rx="9" ry="9"/><ellipse cx="105" cy="168" rx="7" ry="9"/><ellipse cx="305" cy="168" rx="7" ry="9"/></g>
+<g stroke="var(--hi)" stroke-width="1.3"><path d="M34,60v-16M40,60v-16M46,60v-16M52,60v-16M58,60v-16M64,60v-16M70,60v-16M76,60v-16M134,60v-16M140,60v-16M146,60v-16M152,60v-16M158,60v-16M164,60v-16M170,60v-16M176,60v-16M234,60v-16M240,60v-16M246,60v-16M252,60v-16M258,60v-16M264,60v-16M270,60v-16M276,60v-16M384,60v-16M390,60v-16M396,60v-16M402,60v-16M408,60v-16M414,60v-16M420,60v-16M426,60v-16M434,60v-16M440,60v-16M446,60v-16M452,60v-16M458,60v-16M464,60v-16M470,60v-16M476,60v-16"/></g>
+<text x="40" y="30">cílios</text>
+<text x="95" y="225" class="s">caliciforme (muco)</text>
+<text x="300" y="225" class="s">basal (célula-tronco)</text>
+<text x="420" y="225" class="s">lâmina basal</text>
+<text x="400" y="30">colunar ciliada</text>
+</svg></div>
+<p><b>5 tipos de célula:</b> colunares <b>ciliadas</b> (as mais numerosas), <b>caliciformes</b> (muco), <b>basais</b> (tronco, repõem as outras), <b>em escova</b> (microvilos, quimiossensoriais) e <b>granulares pequenas</b> (neuroendócrinas).</p>
+<p>Cílios + muco = <b>escada rolante mucociliar</b>: empurra partículas para a faringe. Fumo paralisa os cílios e aumenta caliciformes.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">2.</span> Vias aéreas superiores</h3>
+<ul>
+<li><b>Vestíbulo do nariz</b>: <b>estratificado pavimentoso</b> (pele), vibrissas, glândulas sebáceas e sudoríparas.</li>
+<li><b>Região respiratória</b>: epitélio respiratório; lâmina própria com <b>plexo venoso</b> ("corpos cavernosos" das conchas) que aquece o ar.</li>
+<li><b>Região olfatória</b> (teto, concha superior): pseudoestratificado <b>sem caliciformes</b>, com 3 células: <b>olfatórias</b> (neurônios bipolares), <b>de sustentação</b> e <b>basais</b>. Na lâmina própria, <b>glândulas de Bowman</b> (serosas, "lavam" os odorantes).</li>
+<li><b>Seios paranasais</b>: epitélio respiratório mais baixo, poucas caliciformes, lâmina própria fina colada ao periósteo.</li>
+<li><b>Nasofaringe</b>: respiratório. <b>Oro e laringofaringe</b>: <b>estratificado pavimentoso não queratinizado</b> (atrito do alimento).</li>
+</ul>
+<h4>Laringe</h4>
+<ul>
+<li>Cartilagens <b>hialinas</b>: tireoide, cricoide, maior parte das aritenoides. <b>Elásticas</b>: epiglote, corniculadas, cuneiformes, ponta das aritenoides.</li>
+<li><b>Pregas vocais</b>: <b>estratificado pavimentoso não queratinizado</b> + ligamento vocal (fibras elásticas) + músculo vocal (<b>esquelético</b>).</li>
+<li><b>Pregas vestibulares</b>: epitélio respiratório, com glândulas.</li>
+<li><b>Epiglote</b>: face lingual pavimentoso; face laríngea passa a respiratório.</li>
+</ul>
+<div class="trap"><b>Pegadinha:</b> onde há atrito (vestíbulo, orofaringe, prega vocal) o epitélio vira <b>estratificado pavimentoso</b>. Onde só passa ar, é <b>respiratório</b>.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">3.</span> Da traqueia ao alvéolo: a tabela que resolve a lâmina</h3>
+<div class="scroll"><table>
+<tr><th>Estrutura</th><th>Epitélio</th><th>Cartilagem</th><th>Glândulas</th><th>Músculo liso</th><th>Dica de lâmina</th></tr>
+<tr><td><b>Traqueia</b></td><td>Respiratório</td><td>Anéis hialinos em "C"</td><td>Sim (submucosa, seromucosas)</td><td>Músculo traqueal, atrás</td><td>Mucosa · submucosa · cartilagem · adventícia</td></tr>
+<tr><td><b>Brônquios</b></td><td>Respiratório</td><td>Placas irregulares</td><td>Sim</td><td>Feixes em espiral</td><td>Cartilagem em ilhas + músculo; nódulos linfoides</td></tr>
+<tr><td><b>Bronquíolo</b></td><td>Simples colunar ciliado → cúbico; caliciformes somem</td><td><b>Não</b></td><td><b>Não</b></td><td><b>Muito</b> (proporcionalmente)</td><td>Aparecem as <b>células clube (Clara)</b></td></tr>
+<tr><td><b>Bronquíolo terminal</b></td><td>Simples cúbico ciliado + clube</td><td>Não</td><td>Não</td><td>Sim</td><td>Último condutor</td></tr>
+<tr><td><b>Bronquíolo respiratório</b></td><td>Cúbico, interrompido por alvéolos</td><td>Não</td><td>Não</td><td>Pouco</td><td>Primeira troca gasosa</td></tr>
+<tr><td><b>Ducto alveolar</b></td><td>Só alvéolos na parede</td><td>Não</td><td>Não</td><td>"Botões" nas bordas</td><td>Corredor de alvéolos</td></tr>
+<tr><td><b>Alvéolo</b></td><td>Pneumócitos I e II</td><td>Não</td><td>Não</td><td>Não</td><td>Septo com capilares e fibras elásticas</td></tr>
+</table></div>
+<p><b>Células clube (Clara):</b> sem cílios, cúpula saliente; secretam proteínas que protegem o epitélio (parecidas com surfactante), <b>destoxificam</b> (citocromo P450) e são <b>células-tronco</b> do bronquíolo. A asma afeta muito os bronquíolos por terem tanto músculo liso e nenhuma cartilagem.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">4.</span> Alvéolo e barreira hematoaérea</h3>
+<div class="fig"><svg viewBox="0 0 500 250" role="img" aria-label="Alvéolo com pneumócitos tipo I e II, macrófago e capilar">
+<circle cx="190" cy="125" r="105" fill="#eef6ff" stroke="var(--hi)" stroke-width="5"/>
+<circle cx="190" cy="125" r="100" fill="none" stroke="var(--lung2)" stroke-width="2"/>
+<ellipse cx="300" cy="125" rx="22" ry="40" fill="var(--lung2)" stroke="var(--an)" stroke-width="2"/>
+<ellipse cx="300" cy="125" rx="9" ry="16" fill="var(--an)"/>
+<ellipse cx="112" cy="60" rx="18" ry="8" fill="var(--hi)"/>
+<rect x="150" y="196" width="44" height="38" rx="10" fill="color-mix(in srgb,var(--hi) 30%,var(--card))" stroke="var(--hi)"/>
+<g fill="#fff" stroke="var(--hi)"><circle cx="162" cy="210" r="4"/><circle cx="180" cy="212" r="4"/><circle cx="170" cy="224" r="4"/></g>
+<path d="M210,110 C220,90 250,96 246,116 C262,124 240,150 224,140 C206,150 196,124 210,110Z" fill="#c7e6a8" stroke="var(--mi)"/>
+<text x="190" y="130" text-anchor="middle" class="h">ar</text>
+<text x="20" y="40">Pneumócito I</text><path class="ld" d="M80,46 L108,56"/>
+<text x="20" y="246" class="s">Pneumócito II (surfactante)</text>
+<text x="330" y="70">Capilar</text><path class="ld" d="M328,74 L306,92"/>
+<text x="330" y="180" class="s">hemácia</text>
+<text x="330" y="125" class="s">← barreira 0,1–1,5 µm</text>
+<text x="262" y="48" class="s">macrófago alveolar</text><path class="ld" d="M280,54 L236,104"/>
+</svg></div>
+<div class="vs">
+<div><h4>Pneumócito tipo I</h4>Pavimentoso, finíssimo. Cobre <b>~95% da superfície</b>. Faz a troca. Não se divide.</div>
+<div><h4>Pneumócito tipo II</h4>Cúbico, mais numeroso em número de células, <b>corpos lamelares</b> → <b>surfactante</b>. Repõe o tipo I.</div>
+<div><h4>Macrófago alveolar</h4>"Célula de poeira". Com hemossiderina = "célula da insuficiência cardíaca".</div>
+</div>
+<p><b>Barreira hematoaérea</b> (de dentro do alvéolo para o sangue): surfactante → citoplasma do pneumócito I → <b>lâmina basal fundida</b> → endotélio do capilar. Os <b>poros de Kohn</b> ligam alvéolos vizinhos. <b>Pleura</b> = mesotélio + conjuntivo.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">5.</span> Tecido nervoso: neurônio</h3>
+<ul>
+<li><b>Corpo (pericário)</b>: núcleo grande e claro, nucléolo evidente, <b>corpúsculos de Nissl</b> (retículo rugoso, basofílicos).</li>
+<li><b>Dendritos</b>: recebem; têm Nissl.</li>
+<li><b>Axônio</b>: conduz; sai do <b>cone de implantação</b>, que <b>não tem Nissl</b>.</li>
+</ul>
+<table>
+<tr><th>Tipo</th><th>Onde</th></tr>
+<tr><td><b>Multipolar</b> (o mais comum)</td><td>Neurônios motores, maioria do SNC</td></tr>
+<tr><td><b>Bipolar</b></td><td>Retina, epitélio olfatório, gânglios coclear e vestibular</td></tr>
+<tr><td><b>Pseudounipolar</b></td><td><b>Gânglios sensitivos</b> (da raiz dorsal e cranianos)</td></tr>
+</table>
+<p><b>Substância cinzenta</b> = corpos de neurônios, dendritos e glia. <b>Substância branca</b> = axônios mielinizados (a mielina é gordura, fica clara) e oligodendrócitos.</p>
+<div class="trap"><b>Pegadinha:</b> no <b>cérebro e cerebelo</b> a cinzenta fica <b>por fora</b> (córtex). Na <b>medula espinal</b> a cinzenta fica <b>por dentro</b>, em forma de "H" ou borboleta.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">6.</span> Neuróglia do SNC</h3>
+<table>
+<tr><th>Célula</th><th>O que faz</th></tr>
+<tr><td><b>Astrócito</b></td><td>A maior e mais numerosa. <b>Pés vasculares</b> na barreira hematoencefálica, controla íons e neurotransmissores, nutre, forma a <b>cicatriz glial</b>. Marcador <b>GFAP</b>. Protoplasmático (cinzenta) e fibroso (branca).</td></tr>
+<tr><td><b>Oligodendrócito</b></td><td>Faz a <b>mielina do SNC</b>. <b>Um</b> oligodendrócito mieliniza <b>vários</b> axônios.</td></tr>
+<tr><td><b>Micróglia</b></td><td>Defesa e <b>fagocitose</b> (o "macrófago do SNC"). Origem diferente: vem do saco vitelino (mesoderma), não do tubo neural.</td></tr>
+<tr><td><b>Ependimária</b></td><td>Reveste <b>ventrículos e canal central</b>; cúbica/colunar com cílios. Modificada no <b>plexo coroide</b>, produz o <b>líquor</b>.</td></tr>
+</table>
+<p class="cap">No SNP as gliais são as <b>células de Schwann</b> e as <b>células satélites</b>.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">7.</span> Córtex, cerebelo e medula</h3>
+<h4>Córtex cerebral: 6 camadas (de fora para dentro)</h4>
+<ol><li>Molecular</li><li>Granular externa</li><li>Piramidal externa</li><li>Granular interna</li><li>Piramidal interna (ganglionar) — células de <b>Betz</b> no córtex motor</li><li>Multiforme</li></ol>
+<h4>Cerebelo: 3 camadas</h4>
+<p><b>Molecular</b> (externa, poucas células) → <b>células de Purkinje</b> (fileira única de corpos grandes, em "garrafa") → <b>granulosa</b> (muitos neurônios pequenos, bem basofílica). Por dentro, substância branca.</p>
+<div class="mem"><b>Para gravar:</b> cerebelo = "<b>M P G</b>" — Molecular, Purkinje, Granulosa. Purkinje é o único neurônio que <b>sai</b> do córtex cerebelar.</div>
+<h4>Medula espinal</h4>
+<p>Cinzenta central em "H": <b>corno anterior</b> com neurônios motores grandes, <b>corno posterior</b> sensitivo; canal central com epêndima. Branca na periferia (funículos).</p>
+</article>
+
+<article class="card">
+<h3><span class="n">8.</span> Meninges, líquor e barreira hematoencefálica</h3>
+<ul>
+<li><b>Dura-máter</b>: externa, conjuntivo <b>denso</b>. No crânio, colada ao periósteo; na medula separada pelo <b>espaço epidural</b> (gordura e veias, onde se faz a anestesia peridural).</li>
+<li><b>Aracnoide</b>: média, <b>avascular</b>, com trabéculas. Abaixo dela o <b>espaço subaracnóideo</b> com líquor. As <b>granulações aracnóideas</b> devolvem o líquor ao sangue.</li>
+<li><b>Pia-máter</b>: interna, <b>vascularizada</b>, colada ao tecido nervoso.</li>
+</ul>
+<p><b>Líquor</b>: feito pelos <b>plexos coroides</b> (ependimárias modificadas + capilares fenestrados), circula nos ventrículos e no espaço subaracnóideo, protege contra impacto.</p>
+<p><b>Barreira hematoencefálica</b>: o principal é o <b>endotélio contínuo com junções oclusivas</b>; ajudam a lâmina basal e os <b>pés dos astrócitos</b>.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">9.</span> Sistema nervoso periférico: nervo, mielina e gânglios</h3>
+<div class="two">
+<div>
+<div class="fig"><svg viewBox="0 0 440 260" role="img" aria-label="Corte transversal de nervo periférico com epineuro, perineuro e endoneuro">
+<circle cx="150" cy="130" r="118" fill="color-mix(in srgb,var(--hi) 10%,var(--card))" stroke="var(--hi)" stroke-width="6"/>
+<g fill="var(--paper)" stroke="var(--im)" stroke-width="3">
+<circle cx="105" cy="95" r="48"/><circle cx="200" cy="105" r="40"/><circle cx="150" cy="185" r="44"/>
+</g>
+<g fill="#fff" stroke="var(--hi)" stroke-width="3">
+<circle cx="90" cy="80" r="8"/><circle cx="115" cy="86" r="7"/><circle cx="98" cy="110" r="8"/><circle cx="124" cy="112" r="6"/><circle cx="76" cy="104" r="6"/>
+<circle cx="190" cy="95" r="7"/><circle cx="212" cy="100" r="8"/><circle cx="198" cy="122" r="7"/>
+<circle cx="140" cy="175" r="8"/><circle cx="164" cy="178" r="7"/><circle cx="150" cy="200" r="8"/><circle cx="130" cy="198" r="6"/>
+</g>
+<text x="285" y="40">Epineuro</text><path class="ld" d="M282,36 L250,60"/>
+<text x="285" y="110">Perineuro</text><path class="ld" d="M282,106 L240,106"/>
+<text x="285" y="140" class="s">(envolve cada fascículo)</text>
+<text x="285" y="200">Endoneuro</text><path class="ld" d="M282,196 L170,182"/>
+<text x="285" y="230" class="s">(envolve cada fibra)</text>
+</svg></div>
+</div>
+<div>
+<ul>
+<li><b>Epineuro</b>: conjuntivo denso, envolve o nervo inteiro.</li>
+<li><b>Perineuro</b>: envolve cada <b>fascículo</b>; células achatadas com <b>junções oclusivas</b> = <b>barreira hematoneural</b>.</li>
+<li><b>Endoneuro</b>: conjuntivo frouxo (fibras reticulares) em volta de <b>cada fibra</b>.</li>
+</ul>
+<div class="vs">
+<div><h4>Célula de Schwann</h4>Mielina do <b>SNP</b>. Cada célula mieliniza <b>um pedaço de um só axônio</b>. Entre elas, os <b>nódulos de Ranvier</b> → condução saltatória (mais rápida).</div>
+<div><h4>Fibra amielínica</h4>Uma Schwann abraça <b>vários axônios</b> finos sem enrolar mielina. Condução lenta (dor em queimação, autônomo).</div>
+</div>
+</div>
+</div>
+<div class="scroll"><table>
+<tr><th>Gânglio</th><th>Neurônio</th><th>Células satélites</th><th>Sinapse dentro?</th><th>Exemplo</th></tr>
+<tr><td><b>Sensitivo</b></td><td><b>Pseudounipolar</b>, grande e redondo</td><td>Muitas, formam um anel completo</td><td><b>Não</b></td><td>Gânglio da raiz dorsal, trigeminal</td></tr>
+<tr><td><b>Autônomo</b></td><td><b>Multipolar</b>, menor</td><td>Poucas, anel incompleto</td><td><b>Sim</b></td><td>Cadeia simpática, gânglios intramurais (parassimpáticos)</td></tr>
+</table></div>
+<div class="trap"><b>Regeneração:</b> no <b>SNP</b> o axônio cortado regenera (degeneração walleriana; Schwann forma um "trilho" e o axônio cresce ~1–3 mm/dia). No <b>SNC</b> quase não regenera (cicatriz glial dos astrócitos e inibidores da mielina dos oligodendrócitos).</div>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="histo"></div></div>
+</div>
+</section>
+
+<!-- ===================== FISIOLOGIA ===================== -->
+<section id="fisiologia" class="sub" style="--c:var(--fi)">
+<div class="head band"><div class="wrap">
+<h2>Fisiologia — Sistema respiratório</h2>
+<p>Cronograma: função e mecânica respiratória, ventilação, difusão, transporte de gases, relação V/Q, defesa do pulmão, circulação pulmonar, controle da respiração, espirometria e gasometria. É a matéria que mais exige raciocínio: entenda o porquê de cada número.</p>
+<div class="chips"><span>Pressões e complacência</span><span>Surfactante</span><span>Volumes</span><span>Difusão</span><span>Curva da Hb</span><span>CO2</span><span>V/Q</span><span>Controle</span><span>Espirometria</span><span>Gasometria</span></div>
+<label class="done"><input type="checkbox" data-done="fisiologia"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card">
+<h3><span class="n">1.</span> Mecânica: como o ar entra</h3>
+<p>O ar vai do lugar de <b>maior pressão para o de menor</b>. Na inspiração o diafragma desce, o tórax aumenta, a pressão no alvéolo fica <b>abaixo</b> da atmosférica e o ar entra (lei de Boyle: mais volume, menos pressão).</p>
+<table>
+<tr><th>Pressão</th><th>Repouso</th><th>Inspiração</th><th>Expiração</th></tr>
+<tr><td>Alveolar</td><td>0</td><td>≈ −1 cmH2O</td><td>≈ +1 cmH2O</td></tr>
+<tr><td>Intrapleural</td><td>≈ −5</td><td>≈ −7,5 (mais negativa)</td><td>volta a −5</td></tr>
+<tr><td>Transpulmonar (alv − pleural)</td><td>+5</td><td>aumenta</td><td>diminui</td></tr>
+</table>
+<p>A pressão pleural é <b>negativa</b> porque o pulmão quer fechar (retração elástica) e a parede quer abrir. Se entra ar na pleura (<b>pneumotórax</b>), essa pressão vira zero e o pulmão colapsa.</p>
+<p><b>Complacência</b> = ΔV/ΔP: facilidade de encher. ↓ na fibrose e no edema (pulmão "duro"); ↑ no enfisema (perde fibras elásticas: enche fácil, mas não esvazia).</p>
+<p><b>Resistência</b> das vias aéreas: o maior ponto de resistência são os <b>brônquios de médio calibre</b>, não os bronquíolos (que são muitos em paralelo). Vago (acetilcolina) contrai; simpático (β2) dilata.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">2.</span> Tensão superficial e surfactante</h3>
+<p>A água que forra o alvéolo puxa as paredes para dentro (tensão superficial) e tende a fechá-lo. <b>Lei de Laplace</b>: P = 2T / r. Alvéolo <b>menor</b> teria pressão <b>maior</b> e esvaziaria no maior.</p>
+<p>O <b>surfactante</b> (dipalmitoilfosfatidilcolina + proteínas, feito pelo <b>pneumócito II</b>) diminui a tensão superficial, mais nos alvéolos pequenos. Resultado:</p>
+<ul><li>↑ complacência (menos esforço para inspirar);</li><li>alvéolos estáveis, não colapsam (atelectasia);</li><li>ajuda a manter os alvéolos "secos" (menos edema).</li></ul>
+<div class="trap"><b>Clínica:</b> o prematuro (antes de ~34 semanas) ainda não produz surfactante suficiente → <b>síndrome do desconforto respiratório do recém-nascido</b> (doença da membrana hialina). Corticoide na mãe acelera a maturação.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">3.</span> Volumes e capacidades pulmonares</h3>
+<div class="two">
+<div class="fig"><svg viewBox="0 0 560 300" role="img" aria-label="Espirograma com volumes e capacidades pulmonares">
+<line x1="40" y1="270" x2="430" y2="270" stroke="var(--mute)"/>
+<line x1="40" y1="30" x2="40" y2="270" stroke="var(--mute)"/>
+<path d="M40,178 C55,158 65,158 80,178 C95,198 105,158 120,158 C135,158 145,178 160,178 C175,158 185,158 200,178 C215,130 225,38 245,38 C265,38 280,222 300,222 C315,222 325,178 340,178 C355,158 365,158 380,178 C395,158 405,158 420,178" fill="none" stroke="var(--fi)" stroke-width="3.5"/>
+<g stroke="var(--line)" stroke-dasharray="4 4"><line x1="40" y1="38" x2="440" y2="38"/><line x1="40" y1="158" x2="440" y2="158"/><line x1="40" y1="178" x2="440" y2="178"/><line x1="40" y1="222" x2="440" y2="222"/></g>
+<g stroke="var(--fi)" stroke-width="2.5"><line x1="445" y1="40" x2="445" y2="156"/><line x1="445" y1="160" x2="445" y2="176"/><line x1="445" y1="180" x2="445" y2="220"/><line x1="445" y1="224" x2="445" y2="268"/></g>
+<text x="452" y="100">VRI ~3.000</text>
+<text x="452" y="172" class="s">VC ~500</text>
+<text x="452" y="205">VRE ~1.100</text>
+<text x="452" y="250">VR ~1.200</text>
+<text x="30" y="42" text-anchor="end" class="s">6 L</text>
+<text x="30" y="274" text-anchor="end" class="s">0</text>
+<text x="230" y="292" class="s">tempo →</text>
+<text x="60" y="140" class="s">respiração tranquila</text>
+<text x="252" y="30" class="s">inspiração máxima</text>
+</svg></div>
+<div>
+<table>
+<tr><th>Capacidade</th><th>Soma</th><th style="text-align:right">~mL</th></tr>
+<tr><td><b>CI</b> inspiratória</td><td>VC + VRI</td><td style="text-align:right">3.500</td></tr>
+<tr><td><b>CRF</b> residual funcional</td><td>VRE + VR</td><td style="text-align:right">2.300</td></tr>
+<tr><td><b>CV</b> vital</td><td>VRI + VC + VRE</td><td style="text-align:right">4.600</td></tr>
+<tr><td><b>CPT</b> pulmonar total</td><td>CV + VR</td><td style="text-align:right">5.800</td></tr>
+</table>
+<p><b>VC</b> volume corrente · <b>VRI/VRE</b> reserva inspiratória/expiratória · <b>VR</b> volume residual (o que sobra após expirar tudo).</p>
+<div class="trap"><b>Pegadinha:</b> a espirometria <b>não mede VR</b>, logo não mede <b>CRF nem CPT</b>. Para isso: pletismografia, diluição de hélio ou lavagem de N2.</div>
+</div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">4.</span> Ventilação</h3>
+<p><b>Ventilação-minuto</b> = VC × FR = 500 × 12 = <b>6 L/min</b>.</p>
+<p><b>Espaço morto anatômico</b> (~150 mL, ~2 mL/kg): ar que fica nas vias condutoras e não troca. <b>Espaço morto fisiológico</b> = anatômico + alvéolos ventilados sem perfusão.</p>
+<p><b>Ventilação alveolar</b> = (VC − espaço morto) × FR = (500 − 150) × 12 = <b>4,2 L/min</b>. É ela que controla a PaCO2.</p>
+<div class="mem"><b>Por isso:</b> respirar rápido e curto (VC pequeno) ventila mal, porque quase tudo vira espaço morto. Hipoventilação → ↑ PaCO2. Hiperventilação → ↓ PaCO2.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">5.</span> Difusão na membrana alvéolo-capilar</h3>
+<p><b>Lei de Fick:</b> a difusão é <b>maior</b> com mais <b>área</b>, maior <b>diferença de pressão</b> e maior <b>solubilidade</b> do gás; é <b>menor</b> com maior <b>espessura</b> da membrana.</p>
+<table>
+<tr><th>Gás</th><th>Alvéolo</th><th>Sangue venoso</th><th>Sangue arterial</th></tr>
+<tr><td>O2</td><td>~100–104</td><td>40</td><td>~95–100</td></tr>
+<tr><td>CO2</td><td>40</td><td>45–46</td><td>40</td></tr>
+</table>
+<p class="cap">Valores em mmHg.</p>
+<ul>
+<li>O <b>CO2 difunde ~20 vezes mais</b> que o O2 (muito mais solúvel). Por isso a doença da membrana derruba primeiro o O2.</li>
+<li>A hemácia leva ~<b>0,75 s</b> no capilar e já se equilibra em ~<b>0,25 s</b>: sobra reserva. No exercício ou na fibrose essa reserva acaba.</li>
+<li>↓ área: enfisema, ressecção. ↑ espessura: fibrose, edema.</li>
+</ul>
+</article>
+
+<article class="card wide">
+<h3><span class="n">6.</span> Transporte de O2: curva da hemoglobina</h3>
+<div class="two">
+<div class="fig"><svg viewBox="0 0 520 300" role="img" aria-label="Curva de dissociação da oxi-hemoglobina normal e desviada para a direita">
+<line x1="60" y1="260" x2="490" y2="260" stroke="var(--mute)"/><line x1="60" y1="30" x2="60" y2="260" stroke="var(--mute)"/>
+<line x1="60" y1="145" x2="480" y2="145" stroke="var(--line)" stroke-dasharray="4 4"/>
+<polyline points="60,260 102,230 144,179.5 173.4,145 228,87.5 312,53 396,41.5 480,34.6" fill="none" stroke="var(--fi)" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="60,260 102,241.6 144,209.4 207,145 270,92 354,57.6 480,39" fill="none" stroke="var(--an)" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="173" y1="145" x2="173" y2="260" stroke="var(--fi)" stroke-dasharray="3 3"/>
+<text x="173" y="280" text-anchor="middle" class="s">P50 ≈ 27</text>
+<text x="228" y="280" text-anchor="middle" class="s">40</text>
+<text x="480" y="280" text-anchor="middle" class="s">100 mmHg</text>
+<text x="50" y="149" text-anchor="end" class="s">50%</text><text x="50" y="40" text-anchor="end" class="s">100%</text>
+<text x="300" y="30" class="h" style="fill:var(--fi)">normal</text>
+<text x="240" y="160" style="fill:var(--an)">desvio à direita</text>
+<text x="240" y="178" class="s">solta mais O2 no tecido</text>
+<text x="70" y="70" class="s">Saturação</text>
+</svg></div>
+<div>
+<p>~<b>98%</b> do O2 vai ligado à <b>hemoglobina</b>; ~2% dissolvido (o dissolvido é o que gera a PaO2). Cada Hb leva 4 O2; a ligação é <b>cooperativa</b> → curva em <b>S (sigmoide)</b>.</p>
+<ul>
+<li><b>Parte plana (alto)</b>: mesmo se a PaO2 cair de 100 para 70, a saturação quase não cai. Segurança no pulmão.</li>
+<li><b>Parte íngreme</b> (abaixo de 60): pequenas quedas de PO2 liberam muito O2 nos tecidos.</li>
+</ul>
+<div class="vs">
+<div><h4>Desvio à direita</h4>↑ CO2, ↑ H+ (↓ pH), ↑ temperatura, ↑ <b>2,3-BPG</b>, exercício. <b>Solta</b> O2 (P50 ↑). É o <b>efeito Bohr</b>.</div>
+<div><h4>Desvio à esquerda</h4>O contrário + <b>Hb fetal</b> e <b>monóxido de carbono</b>. <b>Segura</b> O2 (P50 ↓).</div>
+</div>
+<div class="mem"><b>Gravar:</b> "direita = <b>D</b>escarrega". Tecido em exercício está quente, ácido e com CO2 → a Hb descarrega O2 ali.</div>
+</div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">7.</span> Transporte de CO2</h3>
+<table>
+<tr><th>Forma</th><th style="text-align:right">%</th></tr>
+<tr><td><b>Bicarbonato</b> (HCO3−)</td><td style="text-align:right">~70</td></tr>
+<tr><td>Ligado à Hb (<b>carbamino</b>)</td><td style="text-align:right">~20–23</td></tr>
+<tr><td>Dissolvido</td><td style="text-align:right">~7–10</td></tr>
+</table>
+<p>Na hemácia: CO2 + H2O → H2CO3 → <b>H+ + HCO3−</b> (enzima <b>anidrase carbônica</b>). O HCO3− sai para o plasma trocado por Cl− (<b>desvio do cloreto</b>, Hamburger). O H+ é tamponado pela Hb.</p>
+<p><b>Efeito Haldane</b>: Hb <b>sem O2</b> carrega mais CO2. No pulmão, o O2 entra e "expulsa" o CO2 da Hb.</p>
+<div class="trap"><b>Não confunda:</b> <b>Bohr</b> = o CO2/H+ afeta o <b>O2</b>. <b>Haldane</b> = o O2 afeta o <b>CO2</b>.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">8.</span> Relação ventilação/perfusão (V/Q)</h3>
+<p>Ventilação alveolar ~4 L/min ÷ fluxo ~5 L/min → <b>V/Q ≈ 0,8</b>.</p>
+<div class="fig"><svg viewBox="0 0 480 190" role="img" aria-label="Espectro de V/Q: shunt, normal e espaço morto">
+<g transform="translate(20,10)"><path d="M50,0 L50,50" stroke="var(--mute)" stroke-width="10"/><rect x="40" y="20" width="20" height="14" fill="var(--an)"/><circle cx="50" cy="80" r="32" fill="#eef6ff" stroke="var(--fi)" stroke-width="3"/><path d="M0,120 L100,120" stroke="var(--an)" stroke-width="10"/><text x="50" y="150" text-anchor="middle" class="h">Shunt</text><text x="50" y="170" text-anchor="middle" class="s">V/Q = 0</text></g>
+<g transform="translate(190,10)"><path d="M50,0 L50,50" stroke="var(--mute)" stroke-width="10"/><circle cx="50" cy="80" r="32" fill="#eef6ff" stroke="var(--fi)" stroke-width="3"/><path d="M0,120 L100,120" stroke="var(--an)" stroke-width="10"/><text x="50" y="150" text-anchor="middle" class="h">Normal</text><text x="50" y="170" text-anchor="middle" class="s">V/Q ≈ 0,8</text></g>
+<g transform="translate(360,10)"><path d="M50,0 L50,50" stroke="var(--mute)" stroke-width="10"/><circle cx="50" cy="80" r="32" fill="#eef6ff" stroke="var(--fi)" stroke-width="3"/><path d="M0,120 L100,120" stroke="var(--an)" stroke-width="10"/><rect x="40" y="110" width="20" height="20" fill="var(--ink)"/><text x="50" y="150" text-anchor="middle" class="h">Espaço morto</text><text x="50" y="170" text-anchor="middle" class="s">V/Q = ∞</text></g>
+</svg></div>
+<ul>
+<li><b>Shunt</b> (perfunde, não ventila): pneumonia, atelectasia, edema. <b>Não melhora com O2</b> a 100%.</li>
+<li><b>Espaço morto</b> (ventila, não perfunde): <b>embolia pulmonar</b>.</li>
+<li>Em pé: a <b>base</b> recebe mais ventilação <b>e muito mais</b> perfusão → V/Q baixo (~0,6). O <b>ápice</b> tem V/Q alto (~3), PO2 alta → a TB gosta do ápice.</li>
+<li><b>Vasoconstrição hipóxica</b>: alvéolo com pouco O2 contrai sua arteríola e desvia o sangue para áreas boas (no resto do corpo a hipóxia dilata).</li>
+</ul>
+</article>
+
+<article class="card">
+<h3><span class="n">9.</span> Circulação pulmonar</h3>
+<ul>
+<li>Recebe <b>todo o débito</b> do ventrículo direito, mas com <b>baixa pressão</b> (~25/8, média ~15 mmHg) e <b>baixa resistência</b>, vasos finos e complacentes.</li>
+<li>No exercício a resistência <b>cai</b>: abre capilares fechados (<b>recrutamento</b>) e alarga os abertos (<b>distensão</b>).</li>
+<li><b>Zonas de West</b> (em pé): zona 1 no ápice (alvéolo > artéria, sem fluxo, só em doença/hemorragia), zona 2 intermediária, zona 3 na base (fluxo contínuo).</li>
+<li><b>Circulação brônquica</b> (sistêmica, da aorta) nutre o pulmão; parte drena nas veias pulmonares = <b>shunt fisiológico</b> pequeno.</li>
+<li>Funções metabólicas: a <b>ECA</b> do endotélio pulmonar converte angiotensina I em II e inativa bradicinina; o pulmão também filtra pequenos coágulos.</li>
+</ul>
+</article>
+
+<article class="card">
+<h3><span class="n">10.</span> Mecanismos de defesa do pulmão</h3>
+<table>
+<tr><th>Partícula</th><th>Onde fica e quem tira</th></tr>
+<tr><td>&gt; 10 µm</td><td>Nariz (vibrissas, conchas) → espirro</td></tr>
+<tr><td>2–10 µm</td><td>Traqueia e brônquios → <b>escada mucociliar</b> e tosse</td></tr>
+<tr><td>&lt; 2 µm</td><td>Alvéolos → <b>macrófagos alveolares</b></td></tr>
+</table>
+<p>Também: aquecimento/umidificação, reflexos de <b>tosse e espirro</b>, fechamento da glote, <b>IgA secretora</b>, surfactante (proteínas A e D opsonizam micróbios), lisozima, lactoferrina, defensinas e tecido linfoide (BALT).</p>
+<div class="trap"><b>Clínica:</b> tabagismo paralisa cílios e prejudica macrófagos; fibrose cística deixa o muco grosso; sedação e álcool deprimem a tosse → mais pneumonia.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">11.</span> Controle da respiração</h3>
+<div class="two">
+<div>
+<h4>Os centros (tronco encefálico)</h4>
+<ul>
+<li><b>Bulbo – grupo respiratório dorsal</b>: inspiração, ritmo básico; recebe aferências do IX e X (núcleo do trato solitário).</li>
+<li><b>Bulbo – grupo respiratório ventral</b>: entra na respiração forçada (inspiração e expiração). Tem o <b>complexo pré-Bötzinger</b>, o "marca-passo" do ritmo.</li>
+<li><b>Ponte – centro pneumotáxico</b>: <b>desliga</b> a inspiração, aumenta a frequência. <b>Apnêustico</b>: prolonga a inspiração.</li>
+<li><b>Córtex</b>: controle voluntário (falar, prender o ar).</li>
+</ul>
+<p><b>Reflexo de Hering-Breuer</b>: receptores de estiramento do pulmão, pelo vago, encerram a inspiração quando o pulmão enche muito.</p>
+</div>
+<div>
+<h4>Os sensores</h4>
+<table>
+<tr><th></th><th>Centrais</th><th>Periféricos</th></tr>
+<tr><td>Onde</td><td>Superfície ventral do <b>bulbo</b></td><td><b>Corpos carotídeos</b> (IX) e <b>aórticos</b> (X)</td></tr>
+<tr><td>Sentem</td><td><b>H+ do líquor</b>, que vem do <b>CO2</b> (o CO2 atravessa a barreira; o H+ do sangue não)</td><td><b>↓ PaO2</b> (forte só abaixo de ~60 mmHg), ↑ PaCO2, ↓ pH</td></tr>
+<tr><td>Peso</td><td>Principal estímulo do dia a dia (~70%)</td><td>Único que responde à hipóxia</td></tr>
+</table>
+<div class="trap"><b>Pegadinha:</b> o principal estímulo para respirar é o <b>CO2</b>, não a falta de O2. No DPOC retentor crônico de CO2, os centrais se "acostumam" e o estímulo passa a ser a hipóxia; oxigênio em excesso pode reduzir a ventilação.</div>
+</div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">12.</span> Espirometria</h3>
+<p>Mede volumes e fluxos que se movimentam: <b>CVF</b> (capacidade vital forçada), <b>VEF1</b> (volume expirado no 1º segundo) e a relação <b>VEF1/CVF</b> (Tiffeneau, normal ≥ ~0,7).</p>
+<table>
+<tr><th></th><th>Obstrutivo</th><th>Restritivo</th></tr>
+<tr><td>Exemplos</td><td>Asma, DPOC, bronquiectasia</td><td>Fibrose, obesidade, doença neuromuscular, deformidade torácica</td></tr>
+<tr><td>VEF1</td><td>↓↓</td><td>↓</td></tr>
+<tr><td>CVF</td><td>normal ou ↓</td><td>↓↓</td></tr>
+<tr><td><b>VEF1/CVF</b></td><td><b>&lt; 0,7</b></td><td><b>normal ou ↑</b></td></tr>
+<tr><td>CPT / VR</td><td>normal ou ↑ (aprisionamento de ar)</td><td><b>↓ CPT</b> (confirma)</td></tr>
+</table>
+<p><b>Prova broncodilatadora</b>: repete após salbutamol. Aumento do VEF1 de <b>≥ 200 mL e ≥ 12%</b> = resposta significativa → sugere <b>asma</b> (reversível). Na DPOC a obstrução persiste após o broncodilatador.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">13.</span> Gasometria arterial em 4 passos</h3>
+<div class="two">
+<div>
+<table>
+<tr><th>Parâmetro</th><th style="text-align:right">Normal</th></tr>
+<tr><td>pH</td><td style="text-align:right">7,35–7,45</td></tr>
+<tr><td>PaCO2</td><td style="text-align:right">35–45 mmHg</td></tr>
+<tr><td>HCO3−</td><td style="text-align:right">22–26 mEq/L</td></tr>
+<tr><td>BE (excesso de base)</td><td style="text-align:right">−2 a +2</td></tr>
+<tr><td>PaO2</td><td style="text-align:right">80–100 mmHg</td></tr>
+<tr><td>SatO2</td><td style="text-align:right">&gt; 95%</td></tr>
+</table>
+<p><b>Equação:</b> pH depende de HCO3− / PaCO2. CO2 é o "ácido" (pulmão); HCO3− é a "base" (rim).</p>
+</div>
+<div>
+<ol class="route">
+<li><b>Olhe o pH.</b> &lt; 7,35 = acidemia; &gt; 7,45 = alcalemia.</li>
+<li><b>Quem explica o pH?</b> Se o CO2 anda junto com o pH (CO2 alto e pH baixo) → <b>respiratório</b>. Se o HCO3− anda junto (HCO3− baixo e pH baixo) → <b>metabólico</b>.</li>
+<li><b>Há compensação?</b> O outro sistema vai no <b>mesmo sentido</b>. Acidose metabólica: PaCO2 esperada = 1,5 × HCO3− + 8 (± 2) (<b>Winter</b>). Compensação nunca passa do normal.</li>
+<li><b>Oxigenação:</b> PaO2 e relação PaO2/FiO2 (normal &gt; ~400; ≤ 300 indica lesão pulmonar importante). Na acidose metabólica, calcule o <b>ânion gap</b> = Na − (Cl + HCO3), normal 8–12.</li>
+</ol>
+</div>
+</div>
+<div class="scroll"><table>
+<tr><th>Distúrbio</th><th>pH</th><th>Primário</th><th>Compensação</th><th>Causas típicas</th></tr>
+<tr><td><b>Acidose respiratória</b></td><td>↓</td><td>↑ PaCO2</td><td>rim ↑ HCO3−</td><td>Hipoventilação: DPOC, sedação, doença neuromuscular</td></tr>
+<tr><td><b>Alcalose respiratória</b></td><td>↑</td><td>↓ PaCO2</td><td>rim ↓ HCO3−</td><td>Hiperventilação: ansiedade, dor, altitude, embolia, sepse inicial</td></tr>
+<tr><td><b>Acidose metabólica</b></td><td>↓</td><td>↓ HCO3−</td><td>pulmão ↓ PaCO2 (Kussmaul)</td><td>Cetoacidose, lactato, insuficiência renal, diarreia</td></tr>
+<tr><td><b>Alcalose metabólica</b></td><td>↑</td><td>↑ HCO3−</td><td>pulmão ↑ PaCO2 (hipoventila)</td><td>Vômitos, diuréticos, hipocalemia</td></tr>
+</table></div>
+<div class="mem"><b>Exemplo:</b> pH 7,28 · PaCO2 60 · HCO3− 27. pH baixo e CO2 alto andando juntos → <b>acidose respiratória</b>; HCO3− subiu um pouco → compensação renal inicial (aguda).</div>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="fisio"></div></div>
+</div>
+</section>
+
+<!-- ===================== MICRO ===================== -->
+<section id="micro" class="sub" style="--c:var(--mi)">
+<div class="head band"><div class="wrap">
+<h2>Microbiologia — Fungos e vírus</h2>
+<p>Cronograma: características gerais dos fungos; micoses superficiais, cutâneas e subcutâneas; micoses sistêmicas e oportunistas; características gerais dos vírus (estrutura, replicação, classificação); HIV/Aids; hepatites B e C.</p>
+<div class="chips"><span>Fungo × bactéria</span><span>Levedura, hifa, dimorfismo</span><span>Micoses por profundidade</span><span>Estrutura viral</span><span>Replicação</span><span>Baltimore</span><span>HIV</span><span>Sorologia HBV</span><span>HCV</span></div>
+<label class="done"><input type="checkbox" data-done="micro"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card">
+<h3><span class="n">1.</span> Características gerais dos fungos</h3>
+<ul>
+<li><b>Eucariotos</b> (núcleo verdadeiro), heterotróficos (absorvem nutrientes), maioria aeróbia.</li>
+<li><b>Parede celular</b> de <b>quitina</b>, glucanas e mananas (a bactéria tem peptidoglicano).</li>
+<li><b>Membrana com ergosterol</b> (a nossa tem colesterol) → alvo da <b>anfotericina B</b> e dos <b>azóis</b>.</li>
+<li>Reprodução sexuada e assexuada por <b>esporos</b> (conídios, blastoconídios, artroconídios, clamidoconídios).</li>
+<li>Crescem em <b>ágar Sabouraud</b> (pH ácido, com antibiótico).</li>
+</ul>
+<div class="fig"><svg viewBox="0 0 520 190" role="img" aria-label="Formas dos fungos: levedura, pseudo-hifa, hifa septada e hifa cenocítica">
+<g fill="color-mix(in srgb,var(--mi) 25%,var(--card))" stroke="var(--mi)" stroke-width="2.5">
+<ellipse cx="50" cy="80" rx="24" ry="20"/><ellipse cx="80" cy="60" rx="12" ry="10"/>
+<ellipse cx="150" cy="80" rx="18" ry="12"/><ellipse cx="184" cy="80" rx="18" ry="12"/><ellipse cx="218" cy="80" rx="18" ry="12"/>
+<rect x="262" y="70" width="110" height="20" rx="10"/>
+<rect x="400" y="70" width="110" height="24" rx="12"/>
+</g>
+<g stroke="var(--mi)" stroke-width="2.5"><line x1="290" y1="70" x2="290" y2="90"/><line x1="318" y1="70" x2="318" y2="90"/><line x1="346" y1="70" x2="346" y2="90"/></g>
+<path d="M330,70 L350,40" stroke="var(--mi)" stroke-width="12" stroke-linecap="round"/>
+<g fill="var(--mi)"><circle cx="420" cy="82" r="3"/><circle cx="440" cy="80" r="3"/><circle cx="462" cy="84" r="3"/><circle cx="485" cy="81" r="3"/></g>
+<text x="20" y="130" class="h">Levedura</text><text x="20" y="150" class="s">brotamento</text><text x="20" y="168" class="s">Candida, Cryptococcus</text>
+<text x="140" y="130" class="h">Pseudo-hifa</text><text x="140" y="150" class="s">brotos alongados</text><text x="140" y="168" class="s">Candida</text>
+<text x="262" y="130" class="h">Hifa septada</text><text x="262" y="150" class="s">ramos a 45°</text><text x="262" y="168" class="s">Aspergillus, dermatófitos</text>
+<text x="400" y="130" class="h">Cenocítica</text><text x="400" y="150" class="s">larga, sem septo, 90°</text><text x="400" y="168" class="s">Mucorales</text>
+</svg></div>
+<p><b>Dimórficos térmicos</b>: <b>filamentosos a 25 °C</b> (no ambiente, forma infectante = conídios) e <b>leveduras a 37 °C</b> (no tecido). Ex.: <i>Paracoccidioides</i>, <i>Histoplasma</i>, <i>Sporothrix</i>, <i>Blastomyces</i>. <i>Coccidioides</i> forma <b>esférulas</b> no tecido.</p>
+<div class="mem"><b>Gravar:</b> "Mofo no frio, levedura no calor" (mold in the cold, yeast in the heat).</div>
+<p><b>Diagnóstico:</b> exame direto com <b>KOH</b> (clareia queratina), cultura em Sabouraud, <b>tinta da China/nanquim</b> (cápsula do <i>Cryptococcus</i>), colorações de Grocott e PAS na biópsia, <b>lâmpada de Wood</b>, antígenos e sorologia.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">2.</span> Micoses pela profundidade</h3>
+<div class="fig"><svg viewBox="0 0 500 220" role="img" aria-label="Camadas da pele e profundidade das micoses">
+<rect x="0" y="20" width="300" height="24" fill="#f3e2c8"/>
+<rect x="0" y="44" width="300" height="40" fill="#f2c9b8"/>
+<rect x="0" y="84" width="300" height="60" fill="#e7a99a"/>
+<rect x="0" y="144" width="300" height="56" fill="#f5e7b0"/>
+<path d="M60,20 L60,4" stroke="var(--ink)" stroke-width="3"/>
+<text x="310" y="36">Superficial</text><text x="310" y="54" class="s">camada córnea e pelo</text>
+<text x="310" y="78">Cutânea</text><text x="310" y="96" class="s">epiderme queratinizada, unhas</text>
+<text x="310" y="132">Subcutânea</text><text x="310" y="150" class="s">derme/subcutâneo (trauma)</text>
+<text x="310" y="190">Sistêmica</text><text x="310" y="208" class="s">pulmão → disseminação</text>
+<text x="10" y="37" class="s" style="fill:#5a4520">córnea</text>
+<text x="10" y="68" class="s" style="fill:#5a2b20">epiderme</text>
+<text x="10" y="118" class="s" style="fill:#5a2b20">derme</text>
+<text x="10" y="176" class="s" style="fill:#5a4520">subcutâneo</text>
+</svg></div>
+<p>Quanto mais profunda, mais <b>resposta inflamatória</b> e mais grave. As superficiais quase não inflamam; as sistêmicas entram por <b>inalação</b>.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">3.</span> Micoses superficiais, cutâneas e subcutâneas</h3>
+<div class="scroll"><table>
+<tr><th>Doença</th><th>Agente</th><th>Como é</th><th>Diagnóstico / chave</th></tr>
+<tr><td colspan="4"><b>Superficiais</b> (sem inflamação)</td></tr>
+<tr><td>Pitiríase versicolor</td><td><i>Malassezia</i> (lipofílica)</td><td>Manchas hipo ou hipercrômicas, descamação fina, tronco; piora com calor e oleosidade</td><td>KOH: "<b>espaguete com almôndegas</b>"; Wood amarelo-ouro; <b>sinal de Zileri</b></td></tr>
+<tr><td>Tinea nigra</td><td><i>Hortaea werneckii</i> (demáceo)</td><td>Mancha escura indolor na palma</td><td>Hifas escuras no KOH</td></tr>
+<tr><td>Piedra branca / negra</td><td><i>Trichosporon</i> / <i>Piedraia hortae</i></td><td>Nódulos aderidos ao pelo</td><td>Exame do pelo</td></tr>
+<tr><td colspan="4"><b>Cutâneas</b></td></tr>
+<tr><td>Dermatofitoses (tinhas)</td><td><i>Trichophyton, Microsporum, Epidermophyton</i> (queratinofílicos)</td><td>Lesão <b>anular</b> com borda ativa e centro claro; capitis, corporis, cruris, pedis (pé de atleta), unguium (onicomicose)</td><td>KOH: hifas septadas; cultura. Origem: antropo, zoo (<i>M. canis</i>, gato/cão) ou geofílico</td></tr>
+<tr><td>Candidíase cutânea e mucosa</td><td><i>Candida albicans</i> (microbiota)</td><td>Intertrigo, "sapinho", vulvovaginite, lesões satélites</td><td>Leveduras + <b>pseudo-hifas</b>; teste do <b>tubo germinativo</b></td></tr>
+<tr><td colspan="4"><b>Subcutâneas</b> (entrada por <b>trauma</b>: espinho, farpa, arranhão)</td></tr>
+<tr><td><b>Esporotricose</b></td><td><i>Sporothrix</i> (<i>S. brasiliensis</i>), dimórfico</td><td>Nódulo que ulcera e sobe em cadeia pelo trajeto <b>linfático</b> (linfocutânea). "Doença do jardineiro"; no Brasil, <b>arranhadura de gato</b></td><td>Cultura; corpo asteroide; tratamento <b>itraconazol</b></td></tr>
+<tr><td><b>Cromoblastomicose</b></td><td><i>Fonsecaea pedrosoi</i> (demáceo)</td><td>Lesões <b>verrucosas</b> nas pernas de trabalhador rural, evolução lenta</td><td><b>Corpos fumagoides</b> (escleróticos, "moedas de cobre")</td></tr>
+<tr><td>Micetoma eumicótico</td><td>Vários fungos</td><td>Tumefação + <b>fístulas</b> que drenam <b>grãos</b></td><td>Grãos no exsudato</td></tr>
+<tr><td>Lobomicose</td><td><i>Lacazia loboi</i></td><td>Lesões queloidianas, Amazônia</td><td>Leveduras em cadeia</td></tr>
+</table></div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">4.</span> Micoses sistêmicas e oportunistas</h3>
+<div class="two">
+<div>
+<h4>Sistêmicas endêmicas (imunocompetentes; inalação de conídios do solo)</h4>
+<p><b>Paracoccidioidomicose</b> (<i>P. brasiliensis / lutzii</i>): a mais importante do Brasil. Homem adulto de <b>zona rural</b> (o estrogênio protege a mulher), tabagismo e álcool pioram. Pulmão, <b>boca</b> (estomatite moriforme), linfonodos. Levedura com brotamento múltiplo em "<b>roda de leme</b>" ou "orelhas de Mickey". Formas aguda/juvenil e crônica/adulto.</p>
+<p><b>Histoplasmose</b> (<i>H. capsulatum</i>): <b>fezes de morcegos e aves</b>, cavernas e galinheiros. Leveduras pequenas <b>dentro de macrófagos</b>. Pode imitar tuberculose; grave no HIV.</p>
+<p><b>Coccidioidomicose</b>: solo seco (no Nordeste, <b>caçadores de tatu</b>); <b>esférulas com endósporos</b>.</p>
+</div>
+<div>
+<h4>Oportunistas (imunossupressão)</h4>
+<table>
+<tr><th>Doença</th><th>Chave</th></tr>
+<tr><td><b>Candidíase invasiva</b></td><td>Cateter, neutropenia, antibiótico de amplo espectro, UTI</td></tr>
+<tr><td><b>Criptococose</b></td><td><i>C. neoformans</i>, <b>fezes de pombo</b>; <b>cápsula</b> (tinta da China, antígeno); <b>meningoencefalite</b> no HIV</td></tr>
+<tr><td><b>Aspergilose</b></td><td>Hifa septada a 45°; <b>bola fúngica</b> em cavidade, forma alérgica (ABPA) e invasiva no neutropênico</td></tr>
+<tr><td><b>Mucormicose</b></td><td>Hifa larga sem septo a 90°; <b>diabético em cetoacidose</b>; rinocerebral, invade vasos (necrose)</td></tr>
+<tr><td><b>Pneumocistose</b></td><td><i>P. jirovecii</i>, HIV com <b>CD4 &lt; 200</b>; não cresce em cultura; <b>sem ergosterol</b> → tratar com <b>sulfametoxazol-trimetoprima</b></td></tr>
+</table>
+</div>
+</div>
+<div class="trap"><b>Pegadinha:</b> sistêmica endêmica atinge pessoas <b>saudáveis</b> numa região; oportunista precisa de <b>imunidade baixa</b>. O <i>Pneumocystis</i> é fungo mas não responde a anfotericina nem azóis.</div>
+</article>
+
+<article class="card">
+<h3><span class="n">5.</span> Vírus: estrutura</h3>
+<ul>
+<li><b>Acelulares</b>, parasitas <b>intracelulares obrigatórios</b>, 20–300 nm.</li>
+<li><b>Um só tipo</b> de ácido nucleico: DNA <b>ou</b> RNA.</li>
+<li>Não se dividem: são <b>montados</b>. Antibiótico não age.</li>
+</ul>
+<div class="fig"><svg viewBox="0 0 460 200" role="img" aria-label="Vírus nu icosaédrico e vírus envelopado">
+<g transform="translate(90,90)"><polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="color-mix(in srgb,var(--mi) 20%,var(--card))" stroke="var(--mi)" stroke-width="3"/><path d="M-20,-10 C0,-30 10,20 25,0 C35,-15 -10,25 -25,15" fill="none" stroke="var(--an)" stroke-width="3"/></g>
+<g transform="translate(320,90)"><circle r="72" fill="none" stroke="var(--pa)" stroke-width="7"/>
+<g stroke="var(--pa)" stroke-width="3"><line x1="0" y1="-72" x2="0" y2="-88"/><line x1="51" y1="-51" x2="62" y2="-62"/><line x1="72" y1="0" x2="88" y2="0"/><line x1="51" y1="51" x2="62" y2="62"/><line x1="0" y1="72" x2="0" y2="88"/><line x1="-51" y1="51" x2="-62" y2="62"/><line x1="-72" y1="0" x2="-88" y2="0"/><line x1="-51" y1="-51" x2="-62" y2="-62"/></g>
+<polygon points="0,-45 39,-22 39,22 0,45 -39,22 -39,-22" fill="color-mix(in srgb,var(--mi) 20%,var(--card))" stroke="var(--mi)" stroke-width="3"/><path d="M-15,-8 C0,-22 8,15 18,0" fill="none" stroke="var(--an)" stroke-width="3"/></g>
+<text x="90" y="186" text-anchor="middle" class="h">Nu (não envelopado)</text>
+<text x="320" y="196" text-anchor="middle" class="h">Envelopado</text>
+<text x="168" y="40" class="s">capsídeo</text><text x="168" y="110" class="s" style="fill:var(--an)">genoma</text>
+<text x="400" y="20" class="s" style="fill:var(--pa)">espículas</text>
+</svg></div>
+<p><b>Nucleocapsídeo</b> = genoma + <b>capsídeo</b> (feito de capsômeros); simetria <b>icosaédrica</b>, <b>helicoidal</b> ou complexa. O <b>envelope</b> é lipídico, roubado da célula, com <b>glicoproteínas (espículas)</b> que se ligam ao receptor.</p>
+<div class="vs">
+<div><h4>Envelopados</h4>Sensíveis a sabão, álcool, éter e secagem. Transmissão por fluidos, sangue, sexo, gotículas. Ex.: HIV, HBV, HCV, influenza, herpes.</div>
+<div><h4>Nus</h4>Resistentes ao ambiente e ao ácido do estômago → <b>fecal-oral</b>. Ex.: hepatite A, rotavírus, poliovírus, norovírus.</div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">6.</span> Replicação viral</h3>
+<ol class="route">
+<li><b>Adsorção</b>: espícula liga no <b>receptor</b> da célula. Define o <b>tropismo</b> (HIV → CD4).</li>
+<li><b>Penetração</b>: por endocitose ou fusão do envelope com a membrana.</li>
+<li><b>Desnudamento</b>: libera o genoma.</li>
+<li><b>Síntese</b>: proteínas precoces (enzimas) → cópias do genoma → proteínas tardias (estruturais).</li>
+<li><b>Montagem e maturação</b>.</li>
+<li><b>Liberação</b>: por <b>lise</b> (nus) ou <b>brotamento</b> (envelopados ganham o envelope aqui).</li>
+</ol>
+<p><b>Regra:</b> vírus de <b>DNA replicam no núcleo</b> (exceto poxvírus); vírus de <b>RNA no citoplasma</b> (exceto influenza e retrovírus).</p>
+<p><b>Tipos de infecção:</b> aguda; persistente <b>crônica</b> (HBV, HCV), <b>latente</b> com reativação (herpes), lenta, e <b>transformante/oncogênica</b> (HPV, EBV, HBV, HCV, HTLV).</p>
+<p><b>Diagnóstico:</b> PCR/RT-PCR, sorologia (IgM = recente, IgG = passado), pesquisa de antígeno, cultura com <b>efeito citopático</b>.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">7.</span> Classificação de Baltimore</h3>
+<p>Organiza pelo caminho do genoma até o <b>RNA mensageiro</b>:</p>
+<table>
+<tr><th>Classe</th><th>Genoma</th><th>Exemplos</th></tr>
+<tr><td>I</td><td>DNA dupla fita</td><td>Herpes, adenovírus, HPV</td></tr>
+<tr><td>II</td><td>DNA fita simples</td><td>Parvovírus B19</td></tr>
+<tr><td>III</td><td>RNA dupla fita</td><td>Rotavírus</td></tr>
+<tr><td>IV</td><td>RNA fita simples (+)</td><td>Pólio, HAV, <b>HCV</b>, dengue, SARS-CoV-2</td></tr>
+<tr><td>V</td><td>RNA fita simples (−)</td><td>Influenza, sarampo, raiva</td></tr>
+<tr><td>VI</td><td>RNA (+) com transcriptase reversa</td><td><b>HIV</b> (retrovírus)</td></tr>
+<tr><td>VII</td><td>DNA dupla fita com transcriptase reversa</td><td><b>HBV</b></td></tr>
+</table>
+<p class="cap">RNA (+) já funciona como mRNA. RNA (−) precisa trazer a própria RNA polimerase.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">8.</span> HIV / Aids</h3>
+<div class="two">
+<div>
+<p><b>Retrovírus</b>, gênero <i>Lentivirus</i>. HIV-1 (mundo) e HIV-2 (África Ocidental, menos agressivo). Envelopado, <b>2 fitas de RNA (+)</b> e 3 enzimas: <b>transcriptase reversa, integrase e protease</b>.</p>
+<table>
+<tr><th>Gene</th><th>Produto</th></tr>
+<tr><td><b>gag</b></td><td>Proteínas internas: <b>p24</b> (capsídeo), p17 (matriz)</td></tr>
+<tr><td><b>pol</b></td><td>Transcriptase reversa, integrase, protease</td></tr>
+<tr><td><b>env</b></td><td>gp160 → <b>gp120</b> (liga CD4) + <b>gp41</b> (fusão)</td></tr>
+</table>
+<p><b>Células-alvo:</b> linfócito <b>T CD4+</b>, macrófagos, células dendríticas, micróglia.</p>
+<p><b>Transmissão:</b> sexual (principal), sangue (agulhas compartilhadas, transfusão), vertical (gestação, parto, <b>amamentação</b>). Não passa por beijo, abraço, talheres, picada de inseto.</p>
+</div>
+<div>
+<h4>Ciclo e alvos dos remédios</h4>
+<ol class="route">
+<li><b>gp120 + CD4</b> e depois o correceptor <b>CCR5</b> (macrófago, início) ou <b>CXCR4</b> (T, fase tardia). Alvo: maraviroque (anti-CCR5).</li>
+<li><b>gp41</b> faz a fusão. Alvo: enfuvirtida.</li>
+<li><b>Transcriptase reversa</b> faz DNA a partir do RNA, com muitos erros (variabilidade). Alvo: <b>ITRN</b> (tenofovir, lamivudina) e <b>ITRNN</b> (efavirenz).</li>
+<li><b>Integrase</b> insere o DNA no genoma (<b>provírus</b>, reservatório latente). Alvo: <b>dolutegravir</b>.</li>
+<li>Transcrição, tradução, montagem e <b>brotamento</b>.</li>
+<li><b>Protease</b> corta as poliproteínas → vírus maduro. Alvo: inibidores de protease (darunavir, atazanavir).</li>
+</ol>
+<p class="cap">Esquema inicial usual no Brasil: tenofovir + lamivudina + dolutegravir. Mutação Δ32 do CCR5 dá resistência.</p>
+</div>
+</div>
+<div class="scroll"><table>
+<tr><th>Fase</th><th>Quando</th><th>O que acontece</th></tr>
+<tr><td><b>Aguda</b></td><td>2–4 semanas após a exposição</td><td>"Gripe/mononucleose" (febre, linfonodos, exantema), <b>viremia altíssima</b>, CD4 cai. Muito transmissível.</td></tr>
+<tr><td><b>Latência clínica</b></td><td>Anos (~8–10 sem tratamento)</td><td>Sem sintomas, mas o vírus <b>replica nos linfonodos</b> e o CD4 cai devagar.</td></tr>
+<tr><td><b>Aids</b></td><td>CD4 &lt; 200 ou doença definidora</td><td>Oportunistas: pneumocistose, <b>neurotoxoplasmose</b>, criptococose, tuberculose, candidíase esofágica, CMV, <b>sarcoma de Kaposi</b> (HHV-8), linfoma.</td></tr>
+</table></div>
+<div class="two">
+<div><h4>Diagnóstico</h4><p><b>Testes rápidos</b> (dois de fabricantes diferentes) ou <b>imunoensaio de 4ª geração</b> (anticorpo + <b>antígeno p24</b>, encurta a janela), confirmado por <b>carga viral</b> ou imunoblot. <b>Janela imunológica</b> ~30 dias. <b>Menor de 18 meses</b>: usar carga viral (o anticorpo pode ser da mãe).</p></div>
+<div><h4>Acompanhamento e prevenção</h4><p><b>Carga viral</b> = quanto vírus (resposta ao tratamento). <b>CD4</b> = como está a imunidade. Preservativo, <b>PrEP</b>, <b>PEP</b> (iniciar em até <b>72 h</b>, por 28 dias), TARV na gestante, não amamentar. <b>Indetectável = intransmissível</b> por via sexual.</p></div>
+</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">9.</span> Hepatite B</h3>
+<div class="two">
+<div>
+<p><i>Hepadnaviridae</i>. <b>DNA</b> circular parcialmente dupla fita, envelopado (partícula de Dane, 42 nm). Replica por um <b>RNA intermediário com transcriptase reversa</b>. Fica no núcleo como <b>cccDNA</b> (por isso é difícil curar).</p>
+<p><b>Transmissão:</b> sexual, sangue (agulhas, material cortante) e <b>vertical/perinatal</b>. Muito resistente no ambiente e muito mais contagioso que o HIV.</p>
+<p><b>O vírus não destrói o fígado diretamente</b>: a lesão vem dos <b>linfócitos T CD8</b> atacando hepatócitos infectados.</p>
+<table>
+<tr><th>Idade da infecção</th><th style="text-align:right">Cronifica</th></tr>
+<tr><td>Recém-nascido</td><td style="text-align:right">~90%</td></tr>
+<tr><td>Criança 1–5 anos</td><td style="text-align:right">25–50%</td></tr>
+<tr><td>Adulto</td><td style="text-align:right">~5%</td></tr>
+</table>
+<p>Complicações: <b>cirrose</b> e <b>carcinoma hepatocelular</b> (pode surgir até sem cirrose). O vírus da <b>hepatite D</b> só infecta quem tem HBsAg.</p>
+<p><b>Prevenção:</b> <b>vacina</b> (HBsAg recombinante; ao nascer + esquema) e, no filho de mãe HBsAg+, <b>vacina + imunoglobulina</b> nas primeiras 12–24 h.</p>
+</div>
+<div>
+<h4>Os marcadores (decore o significado)</h4>
+<table>
+<tr><th>Marcador</th><th>Significa</th></tr>
+<tr><td><b>HBsAg</b></td><td>Tem o vírus agora. Mais de <b>6 meses</b> = <b>crônica</b></td></tr>
+<tr><td><b>Anti-HBc IgM</b></td><td>Infecção <b>aguda</b> (ou janela)</td></tr>
+<tr><td><b>Anti-HBc IgG/total</b></td><td>Já teve <b>contato</b> com o vírus (vacina não dá)</td></tr>
+<tr><td><b>HBeAg</b></td><td>Vírus <b>replicando</b>, alta transmissão</td></tr>
+<tr><td><b>Anti-HBe</b></td><td>Replicação caindo</td></tr>
+<tr><td><b>Anti-HBs</b></td><td><b>Imunidade</b> (cura ou vacina)</td></tr>
+</table>
+<div class="scroll"><table>
+<tr><th>Situação</th><th>HBsAg</th><th>Anti-HBc</th><th>Anti-HBs</th></tr>
+<tr><td>Nunca teve, sem vacina</td><td>−</td><td>−</td><td>−</td></tr>
+<tr><td><b>Vacinado</b></td><td>−</td><td>−</td><td><b>+</b></td></tr>
+<tr><td><b>Curado</b></td><td>−</td><td>+ (IgG)</td><td>+</td></tr>
+<tr><td><b>Aguda</b></td><td>+</td><td>+ (<b>IgM</b>)</td><td>−</td></tr>
+<tr><td><b>Crônica</b></td><td>+ (&gt; 6 m)</td><td>+ (IgG)</td><td>−</td></tr>
+<tr><td><b>Janela</b></td><td>−</td><td>+ (<b>IgM</b>)</td><td>−</td></tr>
+</table></div>
+<div class="trap"><b>Pegadinha:</b> na <b>janela imunológica</b> o HBsAg já sumiu e o anti-HBs ainda não apareceu: o <b>único</b> marcador positivo é o <b>anti-HBc IgM</b>.</div>
+</div>
+</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">10.</span> Hepatite C</h3>
+<div class="two">
+<div>
+<p><i>Flaviviridae</i>, gênero <i>Hepacivirus</i>. <b>RNA fita simples (+)</b>, envelopado. Varia muito (genótipos 1 a 7; no Brasil predominam 1 e 3; "quasispécies") → <b>não existe vacina</b>.</p>
+<p><b>Transmissão:</b> principalmente <b>sangue</b>: drogas injetáveis, transfusão antes de 1993, tatuagem, alicate de unha, procedimentos sem esterilização. Sexual e vertical são <b>menos</b> eficientes.</p>
+<p><b>Evolução:</b> aguda quase sempre <b>sem sintomas</b>; <b>cronifica em ~70–85%</b> ("epidemia silenciosa") → cirrose (~20% em 20–30 anos) → carcinoma hepatocelular.</p>
+<p>Manifestações fora do fígado: <b>crioglobulinemia</b> mista, glomerulonefrite, porfiria cutânea tarda, líquen plano.</p>
+</div>
+<div>
+<h4>Diagnóstico e tratamento</h4>
+<ol class="route">
+<li><b>Anti-HCV</b> (triagem): positivo = teve <b>contato</b>. Não diferencia infecção atual de curada.</li>
+<li><b>HCV-RNA</b> (carga viral): positivo = infecção <b>ativa</b>. Negativo com anti-HCV+ = curou.</li>
+<li>Genotipagem e avaliação de fibrose (quando indicado).</li>
+<li><b>Antivirais de ação direta</b> (ex.: sofosbuvir, inibidor da polimerase NS5B, + velpatasvir/daclatasvir, inibidores de NS5A) por 8–12 semanas → <b>cura &gt; 95%</b> (resposta virológica sustentada).</li>
+</ol>
+<div class="trap"><b>Pegadinha:</b> depois da cura o <b>anti-HCV continua positivo</b>; ele <b>não protege</b> e a pessoa pode se reinfectar.</div>
+</div>
+</div>
+<div class="scroll"><table>
+<tr><th></th><th>Hepatite B</th><th>Hepatite C</th></tr>
+<tr><td>Genoma</td><td>DNA (com transcriptase reversa)</td><td>RNA (+)</td></tr>
+<tr><td>Principal via</td><td>Sexual, sangue, vertical</td><td>Sangue</td></tr>
+<tr><td>Cronifica (adulto)</td><td>~5%</td><td>~70–85%</td></tr>
+<tr><td>Vacina</td><td><b>Sim</b></td><td><b>Não</b></td></tr>
+<tr><td>Cura com remédio</td><td>Controle (raramente cura)</td><td><b>Sim</b>, &gt; 95%</td></tr>
+</table></div>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="micro"></div></div>
+</div>
+</section>
+
+<!-- ===================== PARASITO ===================== -->
+<section id="parasito" class="sub" style="--c:var(--pa)">
+<div class="head band"><div class="wrap">
+<h2>Parasitologia — os 5 temas da prova</h2>
+<p>O professor marcou no quadro: <b>leishmaniose, teníase, cisticercose e neurocisticercose (com farmacologia), toxoplasmose e estrongiloidíase</b>. Tudo aqui segue o gabarito das 10 questões dele, na mesma linguagem que ele cobra.</p>
+<div class="chips"><span>Teníase (Q1, Q2)</span><span>Cisticercose (Q2–Q4)</span><span>Farmacologia</span><span>Toxoplasmose (Q5, Q6)</span><span>Strongyloides (Q7, Q8)</span><span>Leishmaniose (Q9, Q10)</span></div>
+<label class="done"><input type="checkbox" data-done="parasito"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card wide">
+<h3><span class="n">1.</span> Teníase × cisticercose × neurocisticercose (Q1, Q2, Q4)</h3>
+<div class="two">
+<div class="fig" style="margin:0"><svg viewBox="0 0 520 330" role="img" aria-label="Ciclo da Taenia solium: humano, ovos, porco, cisticerco na carne">
+<g fill="none" stroke="var(--pa)" stroke-width="3" marker-end="url(#ap)">
+<path d="M190,62 C250,40 310,40 360,62"/>
+<path d="M420,110 C440,150 440,190 420,220"/>
+<path d="M350,270 C290,295 230,295 170,270"/>
+<path d="M100,220 C80,180 80,140 100,108"/>
+</g>
+<path d="M300,96 C260,150 230,180 200,200" fill="none" stroke="var(--an)" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ap2)"/>
+<defs><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="var(--pa)"/></marker><marker id="ap2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="var(--an)"/></marker></defs>
+<g transform="translate(100,40)"><circle cx="20" cy="10" r="14" fill="var(--bone)" stroke="var(--mute)"/><rect x="4" y="26" width="32" height="46" rx="12" fill="var(--bone)" stroke="var(--mute)"/><path d="M10,42 C20,36 26,52 32,46 C26,60 14,56 10,64" stroke="var(--pa)" stroke-width="3" fill="none"/></g>
+<text x="70" y="140" class="h">Humano</text><text x="70" y="158" class="s">hospedeiro definitivo</text><text x="70" y="174" class="s">verme adulto no ID</text>
+<g transform="translate(390,40)"><circle cx="22" cy="24" r="22" fill="var(--paper)" stroke="var(--pa)" stroke-width="3"/><circle cx="22" cy="24" r="11" fill="color-mix(in srgb,var(--pa) 35%,var(--card))"/><g stroke="var(--pa)" stroke-width="1.6"><line x1="16" y1="20" x2="12" y2="16"/><line x1="28" y1="20" x2="32" y2="16"/><line x1="22" y1="30" x2="22" y2="35"/></g></g>
+<text x="330" y="112" class="h">Ovos nas fezes</text><text x="330" y="130" class="s">já infectantes</text>
+<g transform="translate(380,232)"><ellipse cx="40" cy="30" rx="40" ry="22" fill="#f4b6c2" stroke="var(--an)"/><circle cx="82" cy="24" r="14" fill="#f4b6c2" stroke="var(--an)"/><rect x="12" y="46" width="8" height="14" fill="#f4b6c2"/><rect x="58" y="46" width="8" height="14" fill="#f4b6c2"/></g>
+<text x="380" y="318" class="h">Porco</text><text x="436" y="318" class="s">intermediário</text>
+<g transform="translate(110,240)"><path d="M0,20 C10,0 60,-4 76,14 C90,30 60,46 30,44 C10,42 -6,34 0,20Z" fill="#d9786d" stroke="var(--an)"/><circle cx="26" cy="22" r="6" fill="#fff" stroke="var(--mute)"/><circle cx="50" cy="26" r="6" fill="#fff" stroke="var(--mute)"/></g>
+<text x="96" y="312" class="h">Carne com cisticercos</text>
+<text x="250" y="18" text-anchor="middle" class="s">eliminação</text>
+<text x="452" y="176" class="s">porco come</text>
+<text x="230" y="300" class="s">abate</text>
+<text x="8" y="200" class="s">come malcozida</text><text x="8" y="216" class="s">→ TENÍASE</text>
+<text x="230" y="150" style="fill:var(--an)">humano come OVOS</text><text x="230" y="168" style="fill:var(--an)">→ CISTICERCOSE</text>
+</svg></div>
+<div class="scroll"><table>
+<tr><th></th><th>Teníase</th><th>Cisticercose</th><th>Neurocisticercose</th></tr>
+<tr><td>O que é</td><td>Verme <b>adulto</b> no intestino delgado</td><td>Larvas (<b>cisticercos</b>) nos tecidos</td><td>Cisticercose no <b>SNC</b></td></tr>
+<tr><td>Agente</td><td><i>T. solium</i> ou <i>T. saginata</i></td><td>Só <i>T. solium</i></td><td>Só <i>T. solium</i></td></tr>
+<tr><td>Como pega</td><td>Comer <b>carne crua/malcozida com cisticercos</b></td><td>Ingerir <b>ovos</b> (fecal-oral: água, alimento, mãos)</td><td>Igual (ovos)</td></tr>
+<tr><td>Humano é</td><td>Hospedeiro <b>definitivo</b></td><td>Intermediário <b>acidental</b></td><td>Intermediário acidental</td></tr>
+<tr><td>Clínica</td><td>Leve ou nada; desconforto, náusea, apetite alterado; <b>eliminar proglotes</b> é o sinal mais perceptível</td><td>Depende do órgão: nódulos subcutâneos, músculo, olho</td><td><b>Crises epilépticas</b> (o mais comum), cefaleia, vômitos, HIC, <b>hidrocefalia</b>, alterações cognitivas</td></tr>
+<tr><td>Diagnóstico</td><td>Ovos e proglotes nas <b>fezes</b> (ovos das 2 espécies são <b>iguais</b>)</td><td>Sorologia (ELISA, Western blot), imagem, biópsia</td><td><b>TC/RM</b> + epidemiologia + sorologia</td></tr>
+</table></div>
+</div>
+<div class="vs">
+<div><h4>Morfologia</h4>Cestódeo achatado, <b>sem tubo digestório</b> (absorve pelo tegumento). <b>Escólex</b> com 4 ventosas; <i>T. solium</i> tem <b>rostelo armado com ganchos</b> (a <i>saginata</i> não). Colo → <b>proglotes</b> hermafroditas (estróbilo).</div>
+<div><h4>Ovo</h4>Contém a <b>oncosfera hexacanta</b> (6 ganchos) protegida pelo <b>embrióforo</b>. Já sai <b>infectante</b>; <b>não precisa amadurecer no solo</b> (diferente do <i>Ascaris</i>). Calor e secagem reduzem a viabilidade.</div>
+<div><h4>No intermediário</h4>Ovo ingerido → oncosfera atravessa a mucosa com os <b>ganchos embrionários</b> → sangue → músculo estriado → <b>cisticerco</b> (vesícula com escólex invaginado). Carne ingerida → escólex evagina → adulto em <b>2–3 meses</b>.</div>
+<div><h4>Nomes antigos</h4><i>Cysticercus cellulosae</i> (solium, porco) e <i>Cysticercus bovis</i> (saginata, boi) são só as <b>larvas</b>, não outros parasitas. Proglotes da <i>saginata</i> saem ativamente (mais móveis).</div>
+</div>
+<div class="trap"><b>O ponto que mais confunde:</b> comer carne de porco com cisticerco <b>não causa</b> neurocisticercose diretamente: causa <b>teníase</b>. A cisticercose vem de <b>ovos</b> das <b>fezes humanas</b>, então até quem não come porco pode ter. Quem tem <b>só</b> cisticercose <b>não elimina ovos</b>. Fezes negativas <b>não excluem</b> cisticercose. A mesma pessoa pode ter as duas, mas uma não leva obrigatoriamente à outra.</div>
+<div class="mem"><b>Fixação:</b> teníase = "verme no intestino" · cisticercose = "larvas nos tecidos" · neurocisticercose = "larvas no cérebro". Hospedeiro <b>definitivo</b> = onde o parasita faz <b>reprodução sexuada</b> (não é sobre gravidade).</div>
+<h4>Transmissão e controle (Q4)</h4>
+<div class="two">
+<div><p><b>Heteroinfecção</b>: ovos de outra pessoa. <b>Autoinfecção externa</b>: o portador ingere os próprios ovos (mão-boca). <b>Autoinfecção interna</b> por refluxo de proglotes = hipótese antiga, <b>não comprovada</b>; não trate como mecanismo estabelecido.</p><p>Favorecem: falta de saneamento, manancial contaminado, manipulador de alimentos portador, porco com acesso a fezes humanas, abate sem inspeção, pobreza.</p></div>
+<div><p><b>Individual:</b> lavar mãos, água segura, higienizar hortaliças, carne inspecionada e bem cozida.</p><p><b>Coletivo:</b> esgoto tratado, vigilância sanitária, educação, <b>achar e tratar o portador de teníase</b> (protege a comunidade), manejo dos porcos. Abordagem de <b>Saúde Única</b> (humana + animal + ambiente). Inspeção de carne <b>não substitui</b> saneamento: não impede a ingestão de ovos.</p></div>
+</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">2.</span> Farmacologia: teníase e (neuro)cisticercose</h3>
+<p>O quadro diz "<b>terá farmacologia</b>" nesses dois temas. Saiba <b>qual remédio, como age e quando não usar</b>.</p>
+<div class="scroll"><table>
+<tr><th>Fármaco</th><th>Mecanismo</th><th>Uso</th><th>Detalhes que caem</th></tr>
+<tr><td><b>Praziquantel</b></td><td>Aumenta a entrada de <b>cálcio</b> no verme → <b>contração espástica e paralisia</b>; lesa o tegumento e expõe antígenos ao sistema imune</td><td><b>Teníase</b> (dose única, ~5–10 mg/kg); <b>neurocisticercose</b> (~50 mg/kg/dia por ~10–15 dias); também esquistossomose</td><td>Forte metabolismo hepático (CYP3A4): <b>carbamazepina, fenitoína e dexametasona baixam</b> o nível dele. Efeitos: tontura, cefaleia, dor abdominal</td></tr>
+<tr><td><b>Niclosamida</b></td><td><b>Não é absorvida</b>; bloqueia a produção de energia do verme (desacopla a fosforilação oxidativa) → mata escólex e proglotes</td><td><b>Só teníase</b> (age na luz do intestino)</td><td><b>Não</b> age no cisticerco dos tecidos. Na <i>T. solium</i>, proglotes digeridas soltam ovos: pode-se dar laxante depois</td></tr>
+<tr><td><b>Albendazol</b></td><td>Benzimidazol: liga na <b>β-tubulina</b> do parasita → <b>impede os microtúbulos</b> → não capta glicose → acaba o ATP → morte lenta</td><td><b>Cisticercose e neurocisticercose</b> (1ª escolha, ~15 mg/kg/dia por 10–14 dias, até 30); teníase (alternativa)</td><td>Tomar com <b>refeição gordurosa</b> (absorve mais). Vira <b>sulfóxido de albendazol</b> no fígado (ativo, entra no SNC). Dexametasona <b>aumenta</b> o nível. <b>Teratogênico</b>: evitar na gestação. Uso longo: dosar enzimas hepáticas e hemograma</td></tr>
+<tr><td><b>Corticoide</b> (dexametasona, prednisona)</td><td>Anti-inflamatório</td><td><b>Junto ou antes</b> do antiparasitário</td><td>Quando o cisto morre, solta antígenos → <b>edema e inflamação</b> → piora crises e HIC. O corticoide previne essa piora</td></tr>
+<tr><td><b>Antiepilépticos</b></td><td>Controlam as crises</td><td>Neurocisticercose com crises</td><td>Muitas vezes por longo tempo (calcificações viram foco epiléptico)</td></tr>
+</table></div>
+<div class="vs">
+<div><h4>Teníase</h4><b>Praziquantel</b> dose única ou <b>niclosamida</b>.</div>
+<div><h4>Cisticercose</h4><b>Albendazol</b> (ou praziquantel) + <b>corticoide</b>. Conduta depende de local e carga.</div>
+<div><h4>Neurocisticercose</h4><b>Albendazol</b> (± praziquantel em vários cistos) + <b>corticoide</b> + <b>antiepiléptico</b>. Às vezes <b>neurocirurgia</b>.</div>
+</div>
+<div class="trap"><b>Quando NÃO dar antiparasitário:</b> <b>cistos calcificados</b> (já estão mortos: só antiepiléptico); <b>hidrocefalia/HIC</b> não controlada (primeiro derivação ou cirurgia); <b>encefalite cisticercótica</b> com muitos cistos e edema (só corticoide); <b>cisticercose ocular</b> (a inflamação pode cegar; fazer <b>fundo de olho antes</b> e tratar com cirurgia).</div>
+<div class="mem"><b>Gravar:</b> <b>P</b>raziquantel = <b>P</b>aralisia (cálcio). <b>A</b>lbendazol = <b>A</b>cabam os microtúbulos. Niclosamida = só no intestino. "Matar cisto inflama → corticoide junto".</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">3.</span> Toxoplasmose: diagnóstico e gestação (Q5, Q6)</h3>
+<div class="two">
+<div>
+<p><i>Toxoplasma gondii</i>: gato = hospedeiro definitivo; humano = intermediário. Formas: <b>taquizoíto</b> (fase aguda, multiplica rápido e dissemina), <b>bradizoíto</b> em <b>cistos teciduais</b> (fase crônica, fica a vida toda) e <b>oocisto</b> (fezes do gato). Pega por carne crua/malcozida, água e verdura contaminadas, e via placenta.</p>
+<p>Em imunocompetente quase sempre <b>sem sintomas</b> → o diagnóstico é <b>sorológico</b> (ELISA, quimioluminescência, imunofluorescência indireta).</p>
+<h4>Dinâmica dos anticorpos</h4>
+<ul>
+<li><b>IgM</b> sobe primeiro. Pode <b>persistir mais de 1 ano</b> e dar <b>falso-positivo</b> → IgM sozinha <b>não data</b> a infecção.</li>
+<li><b>IgG</b> vem depois e fica <b>a vida toda</b> (mostra exposição, não cura: o parasita persiste nos cistos).</li>
+<li><b>IgA</b> ajuda no congênito; IgE tem uso restrito.</li>
+<li><b>Soroconversão</b> documentada de IgG (negativa → positiva) = prova forte de infecção <b>recente</b>.</li>
+</ul>
+</div>
+<div>
+<table>
+<tr><th>IgG</th><th>IgM</th><th>Interpretação</th></tr>
+<tr><td>−</td><td>−</td><td><b>Suscetível</b> (nunca teve; janela possível) → orientar prevenção e repetir</td></tr>
+<tr><td>+</td><td>−</td><td>Infecção <b>passada</b></td></tr>
+<tr><td>−</td><td>+</td><td>Muito <b>recente</b> ou <b>falso-positivo</b> → repetir nova amostra</td></tr>
+<tr><td>+</td><td>+</td><td>Não diferencia recente de antiga com IgM persistente → <b>teste de avidez</b></td></tr>
+</table>
+<h4>Avidez de IgG (força de ligação)</h4>
+<p><b>Alta avidez</b> feita <b>cedo na gestação</b> → a infecção ocorreu <b>antes</b> da janela do teste (~3–4 meses) → <b>afasta</b> infecção na gestação. <b>Baixa avidez</b> <b>não comprova</b> infecção recente (pode ficar baixa muito tempo). Intermediária = inconclusiva. Alta avidez <b>tardia</b> não exclui infecção no início da gravidez.</p>
+<p><b>PCR</b> acha DNA (líquido amniótico, líquor), mas não prova parasita vivo. No <b>imunossuprimido</b> a reativação pode vir <b>sem IgM</b>. No <b>RN</b>: IgG pode ser da mãe (atravessa a placenta); <b>IgM e IgA</b> indicam produção do próprio bebê.</p>
+</div>
+</div>
+<h4>Na gestação</h4>
+<div class="vs">
+<div><h4>Quem transmite</h4>Principalmente a <b>primoinfecção</b> materna na gestação (taquizoítos chegam à placenta). Reativação (imunossupressão grave) e reinfecção são raras.</div>
+<div><h4>Risco × gravidade</h4>Quanto <b>mais tarde</b> na gestação, <b>maior a chance de transmitir</b>. Quanto <b>mais cedo</b>, <b>mais grave</b> a lesão no feto. Não é absoluto.</div>
+<div><h4>Tríade clássica</h4><b>Hidrocefalia, calcificações intracranianas e coriorretinite</b>. Muitos RN nascem sem sinais e manifestam depois (olho, neurológico) → seguimento.</div>
+<div><h4>Investigação fetal</h4><b>PCR no líquido amniótico</b> a partir de <b>18 semanas</b> e ≥ 4 semanas após a infecção materna. Negativo não exclui. USG normal não exclui.</div>
+</div>
+<p><b>Prevenção:</b> não comer carne crua ou malpassada, lavar mãos e utensílios, água segura, higienizar vegetais, luvas ao mexer em terra ou caixa de areia. <b>Não precisa abandonar o gato.</b></p>
+<p class="cap">Tratamento (se perguntarem): espiramicina na gestante para reduzir transmissão; sulfadiazina + pirimetamina + ácido folínico quando há infecção fetal confirmada ou na neurotoxoplasmose.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">4.</span> Estrongiloidíase (Q7, Q8)</h3>
+<div class="two">
+<div>
+<p><i>Strongyloides stercoralis</i>: ciclo <b>monoxênico</b> (sem intermediário), alternando geração <b>parasitária</b> e de <b>vida livre</b>. Formas: <b>fêmea partenogenética</b> parasita (não precisa de macho), ovos, <b>larva rabditoide L1</b>, <b>larva filarioide L3</b> (infectante; não se alimenta, só procura hospedeiro) e adultos de vida livre (machos e fêmeas).</p>
+<h4>No solo</h4>
+<ul>
+<li><b>Ciclo direto (homogônico)</b>: rabditoide das fezes → vira L3 infectante.</li>
+<li><b>Ciclo indireto (heterogônico)</b>: rabditoide → adultos de vida livre → reprodução sexuada → ovos → L3.</li>
+</ul>
+<p>Umidade e calor favorecem.</p>
+</div>
+<div>
+<h4>No humano</h4>
+<ol class="route">
+<li><b>L3 penetra a pele</b> ativamente (pé descalço).</li>
+<li>Circulação → coração direito → <b>pulmões</b> → atravessa alvéolos → sobe à faringe → é <b>deglutida</b> (pode dar sintomas respiratórios).</li>
+<li><b>Duodeno e jejuno</b>: fêmea partenogenética na mucosa põe ovos que <b>eclodem ali</b>.</li>
+<li>Saem <b>larvas rabditoides nas fezes</b> (não ovos).</li>
+</ol>
+</div>
+</div>
+<div class="vs">
+<div><h4>Autoinfecção (o diferencial)</h4><b>Interna</b>: a larva vira L3 ainda no intestino e penetra a mucosa. <b>Externa</b>: vira L3 na região <b>perianal</b> e penetra a pele. Permite ficar <b>décadas</b> no corpo sem nova exposição. <b>Larva currens</b>: trilha na pele que anda rápido (nádegas, períneo).</div>
+<div><h4>Diagnóstico</h4>Procurar <b>larvas</b> nas fezes, não ovos. Métodos: <b>Baermann-Moraes</b>, <b>Rugai</b>, <b>cultura em placa de ágar</b>; <b>várias amostras</b> (eliminação intermitente). Rabditoide: <b>vestíbulo bucal curto</b> e <b>primórdio genital evidente</b> (diferencia de ancilostomídeo). Sorologia complementa.</div>
+</div>
+<h4>Imunidade e formas graves (Q8)</h4>
+<p>A defesa é do <b>tipo 2</b>: ILC2, <b>Th2</b>, eosinófilos, mastócitos e anticorpos. <b>IL-4</b> → Th2 e troca para <b>IgE</b>; <b>IL-5</b> → <b>eosinófilos</b>; <b>IL-13</b> → muco, motilidade e expulsão. Isso limita, mas <b>não elimina</b> o parasita.</p>
+<div class="vs">
+<div><h4>Hiperinfecção</h4>O ciclo <b>normal acelera</b> (intestino e pulmão): enterocolite, sangramento, íleo, pneumonite, insuficiência respiratória.</div>
+<div><h4>Disseminação</h4>Larvas <b>fora da rota normal</b> (ex.: SNC). As larvas carregam <b>bactérias intestinais</b> → sepse, meningite por gram-negativos. Pode evoluir para falência de órgãos.</div>
+<div><h4>Fatores de risco</h4><b>Corticoides</b> (o principal, mesmo em cursos curtos), <b>HTLV-1</b> (desvia a resposta tipo 2, mais persistência e pior resposta ao tratamento), transplantes, neoplasias hematológicas. <b>HIV sozinho não tem associação tão forte</b>.</div>
+</div>
+<div class="trap"><b>Pegadinha:</b> nas formas graves a <b>eosinofilia pode sumir</b> (principalmente com corticoide); ausência de eosinófilos <b>não exclui</b>. Antes de imunossuprimir alguém exposto, mesmo há muito tempo, investigar (fezes seriadas + sorologia) e tratar conforme protocolo. Tratamento de escolha: <b>ivermectina</b>.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">5.</span> Leishmaniose (Q9, Q10)</h3>
+<div class="two">
+<div>
+<div class="fig" style="margin:0"><svg viewBox="0 0 480 200" role="img" aria-label="Promastigota com flagelo livre e amastigota dentro do macrófago">
+<g transform="translate(20,40)"><path d="M10,60 C30,30 110,26 150,50 C120,80 40,90 10,60Z" fill="color-mix(in srgb,var(--pa) 25%,var(--card))" stroke="var(--pa)" stroke-width="3"/><circle cx="70" cy="56" r="11" fill="var(--hi)"/><rect x="118" y="48" width="12" height="5" rx="2" fill="var(--ink)"/><path d="M150,50 C175,40 185,70 215,52" fill="none" stroke="var(--pa)" stroke-width="3"/></g>
+<text x="30" y="160" class="h">Promastigota</text><text x="30" y="180" class="s">alongada, flagelo livre · no vetor</text>
+<g transform="translate(320,95)"><circle r="78" fill="color-mix(in srgb,var(--im) 12%,var(--card))" stroke="var(--im)" stroke-width="3"/><ellipse cx="-20" cy="-30" rx="20" ry="14" fill="var(--hi)" opacity=".5"/>
+<g fill="color-mix(in srgb,var(--pa) 30%,var(--card))" stroke="var(--pa)" stroke-width="2"><ellipse cx="20" cy="10" rx="13" ry="10"/><ellipse cx="-12" cy="22" rx="13" ry="10"/><ellipse cx="28" cy="38" rx="13" ry="10"/><ellipse cx="-30" cy="0" rx="13" ry="10"/></g>
+<g fill="var(--hi)"><circle cx="17" cy="9" r="4"/><circle cx="-15" cy="21" r="4"/><circle cx="25" cy="37" r="4"/><circle cx="-33" cy="-1" r="4"/></g></g>
+<text x="250" y="192" class="h">Amastigotas no macrófago</text>
+</svg></div>
+<p><b>Ciclo heteroxênico</b>: mamíferos + <b>fêmeas</b> hematófagas de <b>flebotomíneos</b> (<i>Lutzomyia</i> nas Américas — "mosquito-palha"; <i>Phlebotomus</i> no Velho Mundo). Na leishmaniose visceral brasileira (<i>L. infantum</i>) o <b>cão</b> é o principal reservatório doméstico.</p>
+<table>
+<tr><th></th><th>Promastigota</th><th>Amastigota</th></tr>
+<tr><td>Forma</td><td>Alongada, <b>flagelo livre</b> anterior</td><td>Redonda/oval, flagelo curto <b>não emergente</b></td></tr>
+<tr><td>Onde</td><td>Intestino do <b>vetor</b></td><td><b>Dentro de macrófagos</b> do mamífero</td></tr>
+<tr><td>Papel</td><td><b>Metacíclica</b> = forma <b>infectante</b> para o mamífero</td><td>Forma que o vetor <b>ingere</b> e que se vê no <b>diagnóstico direto</b></td></tr>
+</table>
+<p class="cap">Ambas têm núcleo e <b>cinetoplasto</b> (DNA mitocondrial).</p>
+</div>
+<div>
+<h4>Ciclo</h4>
+<ol class="route">
+<li>Flebotomíneo pica e inocula <b>promastigotas metacíclicas</b> na pele; a saliva modula a resposta local.</li>
+<li>Neutrófilos e macrófagos fagocitam; o <b>complemento</b> opsoniza e facilita a entrada. <b>LPG e gp63</b> resistem ao complemento e atrasam o fagolisossomo.</li>
+<li>Calor e pH ácido → viram <b>amastigotas</b> no <b>vacúolo parasitóforo</b>; resistem ao ácido e ao estresse oxidativo (<b>tripanotiona</b>) e se multiplicam por <b>divisão binária</b>.</li>
+<li>Rompem a célula e infectam outros fagócitos. Conforme espécie e resposta: forma <b>cutânea, mucosa ou visceral</b>.</li>
+<li>Novo flebotomíneo ingere amastigotas → no intestino viram promastigotas, <b>aderem</b> (não saem com a digestão) → <b>metaciclogênese</b> → acumulam na parte anterior → nova picada.</li>
+</ol>
+<p class="cap">Sem cisto e sem transmissão fecal-oral.</p>
+</div>
+</div>
+<h4>Leishmaniose visceral e o sistema imune (Q10)</h4>
+<div class="two">
+<div>
+<p><b>Proteção = imunidade celular (Th1)</b>: APC faz <b>IL-12</b> → NK e Th1 → <b>IFN-γ</b> + TNF → macrófago ativado mata com espécies reativas de <b>oxigênio e nitrogênio</b> (NO).</p>
+<p>O parasita atrapalha sinalização e apresentação de antígeno. <b>IL-10</b> freia a resposta. Na doença ativa coexistem respostas inflamatórias e reguladoras (não é só "falta de Th1").</p>
+<p>Ativação <b>policlonal de linfócitos B</b> → <b>hipergamaglobulinemia</b>, mas anticorpo <b>não mata</b> amastigota dentro da célula. Por isso há muito anticorpo e a doença progride.</p>
+</div>
+<div>
+<table>
+<tr><th>Órgão</th><th>O que acontece</th><th>Resulta em</th></tr>
+<tr><td><b>Baço</b></td><td>Hiperplasia, congestão, arquitetura desorganizada</td><td><b>Esplenomegalia</b> e hiperesplenismo</td></tr>
+<tr><td><b>Fígado</b></td><td>Células de <b>Kupffer</b> parasitadas, granulomas</td><td>Hepatomegalia</td></tr>
+<tr><td><b>Medula</b></td><td>Inflamação e disfunção (não é substituição total)</td><td><b>Pancitopenia</b></td></tr>
+</table>
+<p><b>Clínica:</b> <b>febre prolongada</b>, <b>emagrecimento</b>, <b>hepatoesplenomegalia</b>, hipergamaglobulinemia; anemia (palidez, fadiga), plaquetopenia (sangramentos), neutropenia (infecções bacterianas); <b>hipoalbuminemia</b> → edema (↓ pressão oncótica).</p>
+<p><b>Diagnóstico:</b> clínica + epidemiologia + sorologia + parasitológico (aspirado de medula) ou PCR. <b>HIV</b>: doença mais grave, recidivas e sorologia menos sensível.</p>
+<p class="cap">Tratamento (se perguntarem): antimoniato de meglumina; anfotericina B lipossomal em gestantes, HIV e casos graves.</p>
+</div>
+</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">6.</span> Forma infectante × forma diagnóstica (Q3)</h3>
+<p><b>Infectante</b> = a que começa a infecção. <b>Diagnóstica</b> = a que se acha no exame. Nem sempre são a mesma. O dano depende de <b>estágio, tropismo, carga parasitária e resposta do hospedeiro</b>.</p>
+<div class="scroll"><table>
+<tr><th>Parasita</th><th>Infecta por</th><th>Caminho / lesão</th></tr>
+<tr><td><i>Ascaris</i></td><td>Ovo embrionado ingerido</td><td>Fígado → coração D → pulmão → deglutida → intestino. <b>Síndrome de Löffler</b> (tosse, infiltrado, eosinofilia); adulto: obstrução intestinal, vias biliares</td></tr>
+<tr><td><i>Strongyloides</i> e ancilostomídeos</td><td>Larva L3 pela <b>pele</b></td><td>Passagem pulmonar; ancilostomídeo suga sangue → <b>anemia ferropriva</b></td></tr>
+<tr><td><i>Wuchereria bancrofti</i></td><td>L3 deixada pelo mosquito na picada</td><td>Adulto nos <b>linfáticos</b> → linfedema, <b>elefantíase</b></td></tr>
+<tr><td><i>T. solium</i></td><td>Cisticerco (carne) / ovo</td><td>Adulto no intestino / larva nos tecidos. Cisto <b>vivo</b> inflama pouco; ao <b>degenerar</b> expõe antígenos → edema. Cisto ventricular/subaracnóideo → bloqueia líquor</td></tr>
+<tr><td><i>Schistosoma mansoni</i></td><td><b>Cercária</b> (do caramujo) pela pele</td><td>Adultos nas veias mesentéricas; os <b>ovos retidos</b> causam o <b>granuloma</b> (Th2, eosinófilos, macrófagos) → <b>fibrose periportal</b> → hipertensão portal</td></tr>
+</table></div>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="para"></div></div>
+</div>
+</section>
+
+<!-- ===================== IMUNO ===================== -->
+<section id="imuno" class="sub" style="--c:var(--im)">
+<div class="head band"><div class="wrap">
+<h2>Imunologia — as 10 questões do estudo validado</h2>
+<p>A prova costuma sair direto do estudo dirigido. Aqui está cada questão resumida, com os termos que a banca procura na resposta.</p>
+<div class="chips"><span>Tolerância (Q1, Q2)</span><span>Transplante (Q3, Q4)</span><span>Autoimunidade (Q5, Q6)</span><span>Hipersensibilidade (Q7, Q8)</span><span>Imunodeficiência (Q9)</span><span>Cooperação celular (Q10)</span></div>
+<label class="done"><input type="checkbox" data-done="imuno"> Já revisei este bloco</label>
+</div></div>
+<div class="band"><div class="wrap grid">
+
+<article class="card wide">
+<h3><span class="n">1.</span> Tolerância central e periférica (Q1, Q2)</h3>
+<div class="two">
+<div class="fig" style="margin:0"><svg viewBox="0 0 500 250" role="img" aria-label="Timo: seleção positiva no córtex e negativa na medula">
+<rect x="10" y="20" width="300" height="200" rx="30" fill="color-mix(in srgb,var(--im) 14%,var(--card))" stroke="var(--im)" stroke-width="3"/>
+<rect x="110" y="70" width="100" height="100" rx="20" fill="color-mix(in srgb,var(--im) 32%,var(--card))" stroke="var(--im)" stroke-width="2"/>
+<text x="20" y="44" class="h">Córtex</text><text x="124" y="92" class="h">Medula</text>
+<g fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"><circle cx="50" cy="120" r="12"/><circle cx="80" cy="190" r="12"/><circle cx="160" cy="130" r="12"/></g>
+<path d="M62,120 L148,130" stroke="var(--ink)" stroke-width="2" marker-end="url(#ai)"/>
+<path d="M172,130 L330,130" stroke="var(--ok)" stroke-width="3" marker-end="url(#ai)"/>
+<path d="M50,108 L50,70" stroke="var(--no)" stroke-width="2"/>
+<path d="M168,142 L196,200" stroke="var(--no)" stroke-width="2"/>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="var(--ink)"/></marker></defs>
+<text x="56" y="64" class="s">não reconhece MHC → morre</text>
+<text x="150" y="216" class="s">autorreativo forte → apoptose</text>
+<text x="20" y="150" class="s">reconhece MHC próprio:</text><text x="20" y="166" class="s">seleção positiva ✓</text>
+<text x="336" y="122" style="fill:var(--ok)">T maduro tolerante</text>
+<text x="336" y="146" class="s">MHC I → CD8 · MHC II → CD4</text>
+<text x="336" y="186" class="s">alguns CD4 autorreativos</text><text x="336" y="204" class="s">→ Treg (FOXP3)</text>
+</svg></div>
+<div>
+<p><b>Tolerância</b> = <b>ausência de resposta efetora prejudicial</b> contra um antígeno, sobretudo os próprios. É necessária porque o rearranjo <b>aleatório</b> dos receptores sempre gera clones autorreativos. <b>Não é imunossupressão</b>: a defesa contra patógenos continua.</p>
+<p><b>Repertório:</b> rearranjo <b>V(D)J</b> por <b>RAG1/RAG2</b> gera BCR e TCR <b>antes</b> do contato com antígeno. Pontos de checagem: <b>pré-BCR</b> e <b>pré-TCR</b> deixam viver só quem fez receptor funcional.</p>
+<table>
+<tr><th></th><th>Central</th><th>Periférica</th></tr>
+<tr><td>Onde</td><td>Órgãos linfoides <b>primários</b> (timo, medula óssea)</td><td>Órgãos linfoides <b>secundários</b> e tecidos</td></tr>
+<tr><td>T</td><td><b>Seleção negativa</b> (apoptose), principalmente na <b>medula do timo</b>; <b>AIRE e FEZF2</b> fazem as células epiteliais mostrarem antígenos de outros órgãos; parte vira <b>Treg</b></td><td><b>Anergia</b> (antígeno sem coestimulação), <b>deleção</b> (estímulo persistente), <b>Treg</b> (FOXP3, CTLA-4, IL-10, TGF-β), <b>PD-1</b></td></tr>
+<tr><td>B</td><td><b>Edição do receptor</b>, deleção ou anergia na medula óssea</td><td>Sem ajuda de T, o B autorreativo não se ativa</td></tr>
+</table>
+</div>
+</div>
+<div class="trap"><b>Falhas (Q2):</b> defeito de <b>RAG</b> → <b>imunodeficiência combinada grave (SCID)</b>. Defeito de <b>AIRE</b> ou <b>FOXP3</b> → <b>autoimunidade</b>. Seleção positiva insuficiente → não reconhece antígeno apresentado no MHC próprio. Seleção <b>positiva no córtex</b>, <b>negativa sobretudo na medula</b>.</div>
+</article>
+
+<article class="card wide">
+<h3><span class="n">2.</span> Transplante e rejeição (Q3, Q4)</h3>
+<div class="two">
+<div>
+<p><b>Alotransplante</b>: mesma espécie, genética diferente. Os <b>HLA</b> (MHC humano) são muito <b>polimórficos</b> e são os principais <b>aloantígenos</b>. Antígenos menores e o sistema <b>ABO</b> também contam.</p>
+<div class="vs">
+<div><h4>Direto</h4>T do <b>receptor</b> reconhece o <b>HLA intacto</b> na APC <b>do doador</b>.</div>
+<div><h4>Indireto</h4>APC do <b>receptor</b> processa proteína do doador e mostra o peptídeo no <b>MHC próprio</b>.</div>
+<div><h4>Semidireto</h4>APC do receptor "pega" <b>HLA intacto</b> do doador e o exibe.</div>
+</div>
+<p>Ativação precisa de <b>reconhecimento + coestimulação + citocinas</b>.</p>
+<p><b>Celular:</b> <b>CD8</b> mata células do enxerto (perforina/granzimas, Fas-FasL); <b>CD4</b> libera IFN-γ, ativa macrófago, inflama e lesa o endotélio.<br><b>Humoral:</b> B + <b>T foliculares</b> → anticorpos anti-doador → complemento, lesão <b>microvascular</b>. Anticorpos <b>pré-formados</b> reagem na hora.</p>
+</div>
+<div>
+<div class="scroll"><table>
+<tr><th>Rejeição</th><th>Quando</th><th>Mecanismo</th><th>Lesão</th></tr>
+<tr><td><b>Hiperaguda</b></td><td><b>Minutos a horas</b> após reperfusão</td><td>Anticorpos <b>pré-existentes</b> anti-ABO/HLA + complemento</td><td>Trombose, isquemia, necrose. Rara hoje (prova cruzada)</td></tr>
+<tr><td><b>Aguda</b></td><td>Dias a semanas (ou depois, se imunossupressão falha)</td><td><b>Celular</b> (T) ou <b>mediada por anticorpos</b></td><td>Infiltrado mononuclear, <b>tubulite e arterite</b> (rim); inflamação microvascular; <b>C4d</b> ajuda mas não é obrigatório</td></tr>
+<tr><td><b>Crônica</b></td><td>Meses a anos</td><td>Celular + humoral persistentes + fatores não imunes</td><td><b>Remodelamento vascular</b>, estreitamento da luz, <b>fibrose</b>, perda do parênquima</td></tr>
+</table></div>
+<p><b>Avaliação pré-transplante:</b> tipagem <b>ABO e HLA</b>, pesquisa de <b>anticorpos anti-HLA</b>, grau de sensibilização e <b>prova cruzada (crossmatch)</b>. Reduz incompatibilidade e guia a imunossupressão.</p>
+<div class="trap"><b>Pegadinha:</b> o <b>tempo sozinho não define</b> o tipo de rejeição; é preciso histopatologia e critérios imunológicos do órgão.</div>
+</div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">3.</span> Por que surge autoimunidade (Q5)</h3>
+<p>Perda de tolerância → T e B autorreativos causam lesão. <b>Multifatorial</b>: ter o gene <b>não garante</b> a doença.</p>
+<ul>
+<li><b>Genética:</b> variantes de <b>HLA</b>; <b>PTPN22</b> e <b>CTLA4</b> mudam o limiar de ativação; AIRE e FOXP3 (raros); falha em limpar células apoptóticas.</li>
+<li><b>Infecções:</b> <b>mimetismo molecular</b>, ativação inflamatória de APC, ativação "de passagem" de clones autorreativos.</li>
+<li><b>Lesão tecidual:</b> expõe antígenos escondidos → <b>espalhamento de epítopos</b>.</li>
+<li><b>Ambiente:</b> radiação UV, tabagismo, hormônios.</li>
+<li>Inflamação ↑ coestimulação e citocinas → ativa células que ficariam quietas.</li>
+</ul>
+<p><b>Perpetuação:</b> autoanticorpos, imunocomplexos, complemento e T efetoras geram dano, que libera mais autoantígeno (ciclo).</p>
+</article>
+
+<article class="card">
+<h3><span class="n">4.</span> Órgão-específica × sistêmica (Q6)</h3>
+<table>
+<tr><th>Doença</th><th>Mecanismo</th></tr>
+<tr><td colspan="2"><b>Órgão-específicas</b></td></tr>
+<tr><td>Diabetes tipo 1</td><td>T autorreativos destroem <b>células β</b></td></tr>
+<tr><td>Tireoidite de Hashimoto</td><td>Celular + humoral destroem a tireoide</td></tr>
+<tr><td>Doença de Graves</td><td>Anticorpo <b>estimula</b> o receptor de TSH → <b>hipertireoidismo sem destruir</b></td></tr>
+<tr><td>Miastenia gravis</td><td>Anticorpo contra o receptor de acetilcolina → falha neuromuscular</td></tr>
+<tr><td colspan="2"><b>Sistêmicas</b></td></tr>
+<tr><td>Lúpus (LES)</td><td>Anticorpos <b>antinucleares</b> → <b>imunocomplexos</b> em rim, pele, vasos + complemento</td></tr>
+<tr><td>Artrite reumatoide</td><td>Sinovite + manifestações extra-articulares</td></tr>
+</table>
+<p><b>Efetores:</b> Th1 (IFN-γ, macrófago), <b>Th17</b> (IL-17, neutrófilos), CD8 (perforina/granzimas, Fas-FasL), anticorpos (opsonização, complemento, <b>ADCC</b>, imunocomplexos, alterar receptor). Costumam coexistir.</p>
+</article>
+
+<article class="card wide">
+<h3><span class="n">5.</span> Hipersensibilidades (Q7, Q8)</h3>
+<div class="scroll"><table>
+<tr><th>Tipo</th><th>Quem age</th><th>Como lesa</th><th>Tempo</th><th>Exemplos</th></tr>
+<tr><td><b>I — imediata</b></td><td><b>IgE</b> em mastócitos e basófilos (FcεRI); Th2 e Tfh com <b>IL-4 e IL-13</b></td><td>Reexposição agrega IgE → <b>degranulação</b>: histamina, leucotrienos, prostaglandinas → vasodilatação, edema, prurido, broncoconstrição. <b>IL-5</b> → fase tardia eosinofílica</td><td>Minutos</td><td>Rinite alérgica, asma alérgica, <b>anafilaxia</b></td></tr>
+<tr><td><b>II — anticorpo contra célula</b></td><td><b>IgG/IgM</b> contra antígeno <b>fixo</b> na célula ou matriz</td><td>Opsonização, fagocitose, complemento, inflamação <b>ou</b> alteração de receptor</td><td>Horas a dias</td><td>Anemia hemolítica autoimune; <b>Graves</b> e <b>miastenia</b> (nem toda tipo II é citotóxica)</td></tr>
+<tr><td><b>III — imunocomplexo</b></td><td>Complexos de antígeno <b>solúvel</b> + anticorpo depositados</td><td>Complemento + <b>neutrófilos</b> → enzimas e radicais lesam vasos</td><td>Dias</td><td><b>Doença do soro</b>, <b>nefrite lúpica</b></td></tr>
+<tr><td><b>IV — tardia (células T)</b></td><td>Th1 (macrófago), Th17, CD8</td><td>Inflamação celular, <b>sem anticorpo</b></td><td><b>24–72 h</b></td><td><b>Dermatite de contato</b>, <b>teste tuberculínico</b></td></tr>
+</table></div>
+<div class="two">
+<div><h4>Por que a 2ª exposição é pior (Q8)</h4><p>1º contato = <b>sensibilização</b>: expansão clonal, células de memória; no alérgico, IL-4/IL-13 → IgE, que se fixa no mastócito. <b>Sem sintomas</b>. Na reexposição: liberação <b>rápida</b> de histamina e proteases + síntese de leucotrienos e prostaglandinas. <b>Histamina</b> → permeabilidade e prurido; <b>leucotrienos</b> → broncoconstrição e muco; quimiocinas → eosinófilos (fase tardia). Vai de sintoma local a anafilaxia.</p></div>
+<div><p>Nas outras: IgG de maior afinidade, mais imunocomplexo, ou T de memória mais rápidas (dermatite de contato). A intensidade depende de <b>dose, via, antígeno e hospedeiro</b>.</p><div class="trap"><b>Pegadinha:</b> nem toda exposição prévia piora: também pode induzir <b>tolerância</b>, e algumas reações acontecem sem sensibilização prévia reconhecível.</div><div class="mem"><b>Gravar:</b> "<b>ACID</b>" — <b>A</b>nafilática (I), <b>C</b>itotóxica (II), <b>I</b>munocomplexo (III), <b>D</b>elayed/tardia (IV).</div></div>
+</div>
+</article>
+
+<article class="card">
+<h3><span class="n">6.</span> Imunodeficiências (Q9)</h3>
+<div class="vs">
+<div><h4>Primárias</h4>Hoje: <b>erros inatos da imunidade</b>. Defeito <b>intrínseco</b>, geralmente genético; infância ou adulto. Ex.: <b>agamaglobulinemia ligada ao X (BTK)</b>, <b>SCID</b>, <b>doença granulomatosa crônica (NADPH oxidase)</b>, deficiências de complemento. Também dão autoimunidade, inflamação e câncer.</div>
+<div><h4>Secundárias</h4><b>Adquiridas</b>: HIV (T CD4), desnutrição (barreiras, inata e adaptativa), neoplasias, <b>quimioterapia</b> (neutropenia), imunossupressores, perda de proteínas.</div>
+</div>
+<table>
+<tr><th>Defeito em</th><th>Infecções típicas</th></tr>
+<tr><td>Anticorpos (B)</td><td><b>Bactérias encapsuladas</b></td></tr>
+<tr><td>Células T</td><td><b>Vírus, fungos</b> e oportunistas</td></tr>
+<tr><td>Fagócitos</td><td>Bactérias e fungos</td></tr>
+<tr><td>Complemento terminal</td><td><b><i>Neisseria</i></b></td></tr>
+</table>
+<p class="cap">Investigação: hemograma, imunoglobulinas, imunofenotipagem, testes funcionais e causa.</p>
+</article>
+
+<article class="card">
+<h3><span class="n">7.</span> Cooperação entre as células (Q10)</h3>
+<ol class="route">
+<li><b>Célula dendrítica</b> captura antígeno, sente o perigo e migra ao linfonodo.</li>
+<li>Apresenta: <b>MHC II → T CD4</b>; <b>MHC I → T CD8</b>. <b>Apresentação cruzada</b>: antígeno de fora no MHC I.</li>
+<li><b>Coestimulação CD80/CD86–CD28</b> + citocinas definem expansão e tipo de resposta.</li>
+<li><b>CD4</b> coordena: <b>Th1</b> (IFN-γ, macrófago), <b>Th17</b> (neutrófilos, barreiras), <b>Th2</b> (helmintos), <b>Tfh</b> (ajuda o B por <b>CD40L–CD40</b>: troca de classe, maturação de afinidade, plasmócitos e memória).</li>
+<li><b>CD8</b> mata células infectadas. <b>Anticorpos</b> neutralizam, opsonizam e ativam complemento.</li>
+</ol>
+<div class="trap"><b>Se faltar:</b> APC → não começa a resposta; <b>CD4</b> → cai a imunidade celular <b>e</b> a humoral T-dependente; CD8 → vírus e intracelulares; B → encapsuladas; neutrófilo/macrófago → não elimina, mesmo reconhecendo.</div>
+</article>
+
+</div>
+<div class="wrap"><div class="quiz" data-quiz="imuno"></div></div>
+</div>
+</section>
+
+<section id="simulado" class="sub" style="--c:var(--ink)">
+<div class="band"><div class="wrap">
+<h2>Simulado misto</h2>
+<p class="lead">20 questões sorteadas de todos os blocos. Clique em "Novo simulado" para sortear outras.</p>
+<div class="quiz" data-quiz="mix" style="--c:light-dark(#1a1b26,#ecebf2)"></div>
+</div></div>
+</section>
+
+</main>
+
+<footer class="band"><div class="wrap">Feito a partir do roteiro de Anatomia II, dos gabaritos de Parasitologia e Imunologia e dos cronogramas de Histologia, Microbiologia e Fisiologia do módulo. Revise as tabelas do roteiro prático com o atlas ao lado.</div></footer>
+
+<script>
+{
+const Q={
+anat:[
+["Um corpo estranho aspirado tende a ir para qual brônquio, e por quê?",["Esquerdo, por ser mais longo","Direito, por ser mais curto, largo e vertical","Esquerdo, por passar abaixo do arco da aorta","Direito, por ter mais cartilagem"],1,"O brônquio principal direito é mais curto, mais largo e mais vertical: continua quase em linha reta com a traqueia."],
+["Onde se abre o seio esfenoidal?",["Meato superior","Meato médio","Recesso esfenoetmoidal","Meato inferior"],2,"É o único seio que não abre em meato: drena no recesso esfenoetmoidal, acima da concha superior."],
+["Qual concha nasal é um osso independente?",["Superior","Média","Inferior","Todas fazem parte do etmoide"],2,"Superior e média pertencem ao etmoide; a inferior é um osso isolado."],
+["Qual divisão da faringe é exclusivamente respiratória?",["Nasofaringe","Orofaringe","Laringofaringe","Todas"],0,"Oro e laringofaringe recebem ar e alimento."],
+["As pregas vestibulares:",["São as cordas vocais verdadeiras","Ficam abaixo das pregas vocais","Têm função de proteção e são as cordas vocais falsas","Contêm o músculo vocal"],2,"Ficam acima das vocais, fecham na deglutição. O músculo vocal está na prega vocal verdadeira."],
+["Sobre os pulmões, marque a correta:",["O esquerdo tem lobo médio","O direito tem incisura cardíaca e língula","O direito é mais curto e largo porque a cúpula direita do diafragma é mais alta","O esquerdo tem fissura horizontal"],2,"O fígado eleva a cúpula direita. Língula e incisura são do esquerdo; fissura horizontal e lobo médio são do direito."],
+["No hilo do pulmão, as veias pulmonares ficam:",["Em cima","Atrás","Anteriores e inferiores","No centro, atrás do brônquio"],2,"Veias anteriores e inferiores; artéria em cima; brônquio no meio, posterior. No D, o brônquio lobar superior é epiarterial."],
+["Na linha axilar média, a margem inferior da pleura chega a qual costela?",["6ª","8ª","10ª","12ª"],2,"Pulmão 6-8-10; pleura 8-10-12 (medioclavicular, axilar média, paravertebral). O espaço entre eles é o recesso costodiafragmático."]
+],
+histo:[
+["O epitélio respiratório típico é:",["Simples pavimentoso","Estratificado pavimentoso não queratinizado","Pseudoestratificado colunar ciliado com caliciformes","Simples cúbico"],2,"Todas as células tocam a lâmina basal, mas os núcleos ficam em alturas diferentes."],
+["Qual estrutura NÃO tem cartilagem nem glândulas?",["Traqueia","Brônquio principal","Brônquio segmentar","Bronquíolo"],3,"Bronquíolos não têm cartilagem nem glândulas e têm muito músculo liso; aparecem as células clube."],
+["Na prega vocal, o epitélio é:",["Respiratório","Estratificado pavimentoso não queratinizado","Simples cúbico","Transição"],1,"Local de atrito por vibração. As pregas vestibulares têm epitélio respiratório."],
+["A célula que produz surfactante é:",["Pneumócito tipo I","Pneumócito tipo II","Macrófago alveolar","Célula caliciforme"],1,"O tipo II tem corpos lamelares e repõe o tipo I. O tipo I cobre ~95% da superfície."],
+["Quem forma a mielina no SNC?",["Célula de Schwann","Astrócito","Oligodendrócito","Micróglia"],2,"Um oligodendrócito mieliniza vários axônios. No SNP é a Schwann (um segmento de um axônio)."],
+["Neurônios pseudounipolares são típicos de:",["Córtex motor","Gânglios sensitivos da raiz dorsal","Retina","Gânglios autônomos"],1,"Bipolares: retina, olfato, coclear/vestibular. Autônomos: multipolares."],
+["A barreira hematoneural do nervo periférico é feita principalmente pelo:",["Epineuro","Perineuro","Endoneuro","Neurilema"],1,"As células do perineuro têm junções oclusivas e envolvem cada fascículo."],
+["As camadas do córtex cerebelar, de fora para dentro, são:",["Granulosa, Purkinje, molecular","Molecular, Purkinje, granulosa","Molecular, granulosa, Purkinje","Purkinje, molecular, granulosa"],1,"M-P-G. As células de Purkinje formam uma fileira única entre as duas."]
+],
+fisio:[
+["Durante a inspiração tranquila, a pressão intrapleural:",["Fica positiva","Fica mais negativa (≈ −7,5 cmH2O)","Iguala a atmosférica","Não muda"],1,"O tórax expande, a pleural fica mais negativa e o alvéolo fica abaixo da pressão atmosférica."],
+["Qual destes a espirometria simples NÃO mede?",["Volume corrente","Capacidade vital","Capacidade residual funcional","VEF1"],2,"CRF = VRE + VR, e o VR não sai do pulmão. Precisa pletismografia ou diluição de gás."],
+["Qual fator desvia a curva da Hb para a direita?",["Hipotermia","Alcalose","Aumento de 2,3-BPG","Monóxido de carbono"],2,"Direita: ↑CO2, ↑H+, ↑temperatura, ↑2,3-BPG. A Hb solta mais O2 nos tecidos."],
+["A maior parte do CO2 é transportada como:",["CO2 dissolvido","Carbaminoemoglobina","Bicarbonato","Ligado à albumina"],2,"~70% como HCO3−, formado pela anidrase carbônica dentro da hemácia."],
+["Embolia pulmonar cria qual alteração V/Q?",["Shunt (V/Q = 0)","Espaço morto (V/Q alto)","V/Q normal","Hipoventilação global"],1,"O alvéolo é ventilado, mas não há sangue: espaço morto."],
+["O principal estímulo para os quimiorreceptores centrais é:",["Queda de PaO2","Aumento de H+ no líquor, vindo do CO2","Aumento de K+","Queda de bicarbonato no sangue"],1,"O CO2 cruza a barreira e vira H+ no líquor. A hipóxia é sentida pelos periféricos (carotídeos e aórticos)."],
+["Espirometria com VEF1/CVF = 0,55 e melhora de 15% e 300 mL no VEF1 após broncodilatador sugere:",["Restrição","Obstrução reversível (asma)","DPOC sem reversão","Normal"],1,"Relação < 0,7 = obstrução; resposta ≥ 12% e 200 mL = significativa, típica da asma."],
+["pH 7,30; PaCO2 30; HCO3 15. O distúrbio é:",["Acidose respiratória","Acidose metabólica com compensação respiratória","Alcalose respiratória","Alcalose metabólica"],1,"pH baixo com HCO3 baixo = metabólica. Winter: 1,5×15+8 = 30,5 ± 2 → PaCO2 30 é compensação adequada."]
+],
+micro:[
+["O alvo da anfotericina B e dos azóis nos fungos é:",["Quitina","Peptidoglicano","Ergosterol","Colesterol"],2,"Fungos têm ergosterol na membrana. Pneumocystis não tem, por isso não responde a eles."],
+["Fungo dimórfico térmico a 37 °C se apresenta como:",["Hifa","Levedura","Esporangióforo","Micélio aéreo"],1,"Mofo no frio (25 °C), levedura no calor (37 °C, no tecido)."],
+["Esporotricose linfocutânea após arranhadura de gato é causada por:",["Malassezia","Sporothrix","Fonsecaea","Trichophyton"],1,"Micose subcutânea por inoculação traumática, com nódulos no trajeto linfático. Tratamento: itraconazol."],
+["Levedura com múltiplos brotamentos em 'roda de leme' indica:",["Histoplasmose","Criptococose","Paracoccidioidomicose","Candidíase"],2,"Paracoccidioides, a micose sistêmica mais importante do Brasil."],
+["No HIV, a gp120 se liga primeiro a:",["CCR5","CD4","CXCR4","gp41"],1,"Depois usa o correceptor (CCR5 ou CXCR4); a gp41 faz a fusão."],
+["Paciente com HBsAg (−), anti-HBc (−), anti-HBs (+):",["Infecção aguda","Hepatite B crônica","Vacinado","Janela imunológica"],2,"Só anti-HBs: imunidade por vacina. Se tivesse anti-HBc IgG junto, seria cura de infecção."],
+["Na janela imunológica da hepatite B, o único marcador positivo é:",["HBsAg","Anti-HBs","Anti-HBc IgM","HBeAg"],2,"O HBsAg já sumiu e o anti-HBs ainda não apareceu."],
+["Anti-HCV positivo com HCV-RNA negativo significa:",["Infecção ativa","Infecção passada curada (ou falso-positivo)","Vacinação","Hepatite crônica com replicação"],1,"Anti-HCV mostra contato e não protege; não existe vacina para hepatite C."]
+],
+para:[
+["Comer carne de porco malcozida com cisticercos causa:",["Neurocisticercose","Cisticercose muscular","Teníase","Toxoplasmose congênita"],2,"A cisticercose vem da ingestão de ovos de T. solium das fezes humanas, não da carne."],
+["Na cisticercose humana, o ser humano é hospedeiro:",["Definitivo","Intermediário acidental","Paratênico","Reservatório"],1,"Definitivo é onde o verme adulto faz reprodução sexuada (teníase)."],
+["Mecanismo do praziquantel:",["Inibe a β-tubulina","Aumenta a entrada de cálcio, causando paralisia espástica","Desacopla a fosforilação oxidativa sem ser absorvido","Bloqueia a integrase"],1,"Albendazol inibe a β-tubulina; niclosamida desacopla e age só no intestino."],
+["Por que se associa corticoide ao albendazol na neurocisticercose?",["Aumenta a morte dos cistos","Reduz a inflamação e o edema causados pela morte dos cistos","Evita resistência","Substitui o antiepiléptico"],1,"Cisto morrendo libera antígenos e inflama. O corticoide também aumenta o nível do sulfóxido de albendazol."],
+["Em qual situação NÃO se usa antiparasitário?",["Cistos viáveis no parênquima","Apenas cistos calcificados","Cisto subcutâneo isolado sintomático","Vários cistos viáveis com crises controladas"],1,"Calcificados já estão mortos: só antiepiléptico. Também evitar na hidrocefalia não tratada e na cisticercose ocular."],
+["Gestante no 1º trimestre: IgG+ e IgM+ para toxoplasmose. Próximo passo:",["Iniciar aborto terapêutico","Teste de avidez de IgG","Concluir infecção recente pela IgM","Repetir só no parto"],1,"IgM persiste e dá falso-positivo. Alta avidez cedo na gestação afasta infecção recente."],
+["Na toxoplasmose congênita:",["O risco de transmitir é maior no início da gestação","A gravidade é maior quando a infecção é precoce","IgG no RN prova infecção","USG normal exclui infecção"],1,"Transmissão aumenta com a idade gestacional; gravidade é maior no início. IgM/IgA no RN indicam produção própria."],
+["No exame de fezes da estrongiloidíase, procuram-se:",["Ovos larvados","Larvas rabditoides","Proglotes","Cistos"],1,"Os ovos eclodem na mucosa. Métodos: Baermann-Moraes, Rugai, placa de ágar, com várias amostras."],
+["Principal fator de risco para hiperinfecção por Strongyloides:",["HIV isolado","Corticoterapia","Gestação","Diabetes"],1,"Corticoides (mesmo cursos curtos) e HTLV-1. A eosinofilia pode estar ausente."],
+["Na leishmaniose visceral, a forma encontrada no aspirado de medula é:",["Promastigota metacíclica","Amastigota dentro de macrófagos","Tripomastigota","Oocisto"],1,"A promastigota metacíclica é a forma infectante inoculada pelo flebotomíneo."]
+],
+imuno:[
+["A seleção positiva dos timócitos ocorre principalmente no:",["Córtex do timo","Medula do timo","Baço","Linfonodo"],0,"Positiva no córtex (reconhecer MHC próprio); negativa sobretudo na medula (AIRE)."],
+["Defeito no gene AIRE leva a:",["SCID","Autoimunidade por falha da tolerância central","Agamaglobulinemia","Deficiência de complemento"],1,"AIRE faz o timo apresentar antígenos de outros órgãos. RAG defeituoso causa SCID."],
+["Rejeição em minutos após a reperfusão é causada por:",["Linfócitos T CD8","Anticorpos pré-existentes anti-ABO/HLA","Fibrose vascular","Macrófagos ativados por IFN-γ"],1,"Hiperaguda: anticorpos prontos + complemento → trombose. O crossmatch previne."],
+["APC do receptor processa proteína do doador e apresenta no MHC próprio. Isso é reconhecimento:",["Direto","Indireto","Semidireto","Cruzado"],1,"Direto: HLA intacto na APC do doador. Semidireto: APC do receptor exibe HLA intacto do doador."],
+["Doença de Graves é exemplo de hipersensibilidade:",["Tipo I","Tipo II, por anticorpo que estimula receptor","Tipo III","Tipo IV"],1,"Nem toda tipo II destrói: aqui o anticorpo estimula o receptor de TSH."],
+["Teste tuberculínico positivo em 48–72 h é hipersensibilidade:",["I","II","III","IV"],3,"Tipo IV: mediada por células T, sem anticorpo."],
+["Deficiência de componentes terminais do complemento predispõe a:",["Candida","Neisseria","Pneumocystis","Vírus herpes"],1,"Anticorpos → encapsuladas; T → vírus e fungos; complemento terminal → Neisseria."],
+["A ajuda do Tfh ao linfócito B ocorre principalmente via:",["CD28–CD80","CD40L–CD40","PD-1","CTLA-4"],1,"CD40L–CD40 + citocinas: troca de classe, maturação de afinidade, plasmócitos e memória."]
+]};
+const L="ABCD";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pick=()=>{const all=[];for(const k in Q)for(const q of Q[k])all.push(q);for(let i=all.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[all[i],all[j]]=[all[j],all[i]]}return all.slice(0,20)};
+function render(box){
+const key=box.dataset.quiz;const list=key==="mix"?pick():Q[key];box._list=list;box._got=0;box._done=0;
+box.innerHTML='<div class="bar"><h3>'+(key==="mix"?"Simulado misto":"Mini-simulado")+'</h3><span class="score">0 / '+list.length+'</span></div>'+
+list.map((q,i)=>'<div class="qq" data-i="'+i+'"><p>'+(i+1)+'. '+esc(q[0])+'</p>'+q[1].map((o,j)=>'<button type="button" class="op" data-j="'+j+'">'+L[j]+') '+esc(o)+'</button>').join('')+'<div class="ex">'+esc(q[3])+'</div></div>').join('')+
+'<div class="bar" style="margin-top:10px"><span class="cap">Clique numa alternativa para corrigir.</span><button type="button" class="btn">'+(key==="mix"?"Novo simulado":"Refazer")+'</button></div>';
+}
+document.querySelectorAll(".quiz").forEach(box=>{
+render(box);
+box.addEventListener("click",e=>{
+if(e.target.closest(".btn")){render(box);return}
+const b=e.target.closest(".op");if(!b)return;
+const qq=b.closest(".qq");if(qq.classList.contains("answered"))return;
+const q=box._list[+qq.dataset.i];const j=+b.dataset.j;
+qq.classList.add("answered");
+qq.querySelectorAll(".op")[q[2]].classList.add("ok");
+if(j!==q[2])b.classList.add("no");else box._got++;
+box._done++;
+box.querySelector(".score").textContent=box._got+" / "+box._list.length+(box._done===box._list.length?" ✓":"");
+});
+});
+document.querySelectorAll("[data-done]").forEach(cb=>{
+const k="morfo-done-"+cb.dataset.done;
+try{cb.checked=localStorage.getItem(k)==="1"}catch(e){}
+cb.addEventListener("change",()=>{try{localStorage.setItem(k,cb.checked?"1":"0")}catch(e){}});
+});
+}
+</script>
+</body>
+</html>
